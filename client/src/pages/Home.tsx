@@ -5,13 +5,12 @@ import FormularioLead from '@/components/FormularioLead';
 import BotónCTASticky from '@/components/BotónCTASticky';
 import FAQAccordion from '@/components/FAQAccordion';
 import { Button } from '@/components/ui/button';
-import { Flame, Users, Trophy, Calendar, MapPin, DollarSign, CheckCircle2 } from 'lucide-react';
+import { Flame, Users, Trophy, Calendar, MapPin, CheckCircle2, Play } from 'lucide-react';
 
 /**
- * Landing Page SAFT Academy Clínic Julio 2026
- * Diseño: Minimalismo Deportivo Profesional
- * Objetivo: Captación de leads con máxima conversión
- * Prioridad: Conversión sobre estética
+ * Landing Page SAFT Summer Clinic 2026 - CRO REBUILD V4
+ * Arquitectura optimizada para conversión de padres desde Meta Ads
+ * Prioridad: Confianza → Identificación → Credibilidad → Acción
  */
 
 export default function Home() {
@@ -37,7 +36,7 @@ export default function Home() {
             {/* Contenido Izquierda */}
             <div className="space-y-6">
               <h1 className="text-4xl md:text-5xl lg:text-6xl leading-tight" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 800 }}>
-                Tu hijo no será uno más dentro de un grupo.
+                Tu hijo o hija no será uno más dentro de un grupo.
               </h1>
 
               <p className="text-lg md:text-xl leading-relaxed text-primary-foreground/90" style={{ fontFamily: 'Inter, sans-serif' }}>
@@ -56,7 +55,7 @@ export default function Home() {
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1" />
-                  <span className="text-base" style={{ fontFamily: 'Inter, sans-serif' }}>Grupos reducidos y seguimiento individualizado</span>
+                  <span className="text-base" style={{ fontFamily: 'Inter, sans-serif' }}>Grupos reducidos y atención individualizada</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1" />
@@ -74,8 +73,33 @@ export default function Home() {
         </div>
       </section>
 
-      {/* BLOQUE 2: EL PROBLEMA */}
+      {/* BLOQUE 2: BLOQUE EMOCIONAL - NUEVO */}
       <section className="py-12 md:py-16 bg-white">
+        <div className="container">
+          <div className="max-w-3xl mx-auto">
+            <h2 className="text-3xl md:text-4xl text-primary mb-6 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+              ¿Por qué hay jugadores que entrenan bien pero luego no consiguen mostrarlo en los partidos?
+            </h2>
+
+            <p className="text-lg leading-relaxed text-muted-foreground mb-8 text-center" style={{ fontFamily: "Inter, sans-serif" }}>
+              Muchos padres ven esfuerzo. Ven compromiso. Ven ganas. Pero no siempre entienden qué está frenando realmente el desarrollo de su hijo o hija.
+            </p>
+
+            <p className="text-lg leading-relaxed text-muted-foreground text-center mb-10" style={{ fontFamily: "Inter, sans-serif" }}>
+              En SAFT trabajamos para identificar esas necesidades y ayudar a cada futbolista desde el punto en el que se encuentra hoy.
+            </p>
+
+            <div className="text-center">
+              <Button className="btn-accent" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 600 }}>
+                QUIERO RECIBIR INFORMACIÓN
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* BLOQUE 3: EL PROBLEMA */}
+      <section className="py-12 md:py-16 bg-primary/5">
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             {/* Contenido */}
@@ -99,10 +123,10 @@ export default function Home() {
 
             {/* Imagen Placeholder */}
             <div className="order-1 lg:order-2">
-              <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-xl h-64 md:h-80 flex items-center justify-center border-2 border-dashed border-primary/20">
+              <div className="bg-gradient-to-br from-accent/10 to-primary/10 rounded-xl h-64 md:h-80 flex items-center justify-center border-2 border-dashed border-accent/20">
                 <div className="text-center">
-                  <Users className="w-16 h-16 text-primary/40 mx-auto mb-4" />
-                  <p className="text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Entrenamiento real - Jugadores trabajando</p>
+                  <Trophy className="w-16 h-16 text-accent/40 mx-auto mb-4" />
+                  <p className="text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Fotografía: Entrenamiento</p>
                 </div>
               </div>
             </div>
@@ -110,25 +134,25 @@ export default function Home() {
         </div>
       </section>
 
-      {/* BLOQUE 3: EL DIFERENCIAL */}
-      <section className="py-12 md:py-16 bg-primary/5">
+      {/* BLOQUE 4: EL DIFERENCIAL - GRAN PESO VISUAL */}
+      <section className="py-12 md:py-16 bg-white">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            Lo que funciona para un jugador no siempre funciona para otro.
+            Tu hijo o hija no será uno más dentro de un grupo.
           </h2>
 
           <p className="text-lg text-muted-foreground text-center max-w-2xl mx-auto mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
-            Algunos necesitan corregir aspectos técnicos. Otros recuperar confianza. Otros entender por qué entrenan bien pero luego no consiguen mostrarlo en los partidos. Por eso trabajamos con grupos reducidos y atención individualizada. Porque antes de ayudar a mejorar, primero hay que entender qué necesita cada jugador.
+            Aquí explicamos exactamente qué significa eso y cómo lo hacemos realidad.
           </p>
 
           {/* Grid de Beneficios */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
             {[
-              { icon: Users, title: 'Atención individualizada', desc: 'Tu hijo recibe la atención que normalmente se pierde en grupos masificados.' },
-              { icon: Trophy, title: 'Correcciones específicas', desc: 'Trabajamos sobre los aspectos que más necesita mejorar.' },
+              { icon: Users, title: 'Grupos reducidos', desc: 'Máximo 8-10 jugadores por grupo. Esto permite que cada uno reciba atención real.' },
+              { icon: Trophy, title: 'Atención individualizada', desc: 'Cada jugador recibe correcciones específicas basadas en sus necesidades reales.' },
+              { icon: CheckCircle2, title: 'Trabajo adaptado', desc: 'No todos aprenden igual. Adaptamos el trabajo a cada futbolista.' },
               { icon: Flame, title: 'Confianza', desc: 'Buscamos que el jugador vuelva a sentirse capaz dentro del campo.' },
-              { icon: CheckCircle2, title: 'Preparación', desc: 'Le ayudamos a llegar mejor preparado al inicio de la temporada.' },
-              { icon: Users, title: 'Grupos reducidos', desc: 'Más interacción, más correcciones y más aprendizaje.' },
+              { icon: Users, title: 'Correcciones específicas', desc: 'Trabajamos sobre los aspectos que más necesita mejorar cada uno.' },
               { icon: Trophy, title: 'Entorno profesional', desc: 'Un entorno diseñado para ayudarle a crecer como futbolista.' },
             ].map((benefit, idx) => (
               <Card
@@ -150,40 +174,35 @@ export default function Home() {
               </Card>
             ))}
           </div>
-
-          <div className="text-center">
-            <Button className="btn-accent">
-              QUIERO RECIBIR INFORMACIÓN
-            </Button>
-          </div>
         </div>
       </section>
 
-      {/* BLOQUE 4: HISTORIAS REALES */}
-      <section className="py-12 md:py-16 bg-white">
+      {/* BLOQUE 5: TESTIMONIOS EN VÍDEO - MOVIDO ARRIBA */}
+      <section className="py-12 md:py-16 bg-primary/5">
         <div className="container">
-          <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            Historias reales de jugadores
+          <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+            Lo que dicen padres y jugadores.
           </h2>
 
-          <p className="text-lg text-muted-foreground text-center max-w-2xl mx-auto mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
-            Cada jugador tiene un camino diferente. Nuestro trabajo consiste en acompañarle a recorrer el suyo.
-          </p>
-
-          {/* Grid de Historias */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {[
-              { name: 'Iván Surkov', story: 'Recuperó confianza y mejoró su rendimiento' },
-            ].map((player, idx) => (
-              <Card key={idx} className="p-6 border-2 border-border hover:border-accent transition-colors duration-300">
-                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
-                  <Trophy className="w-12 h-12 text-primary/40" />
+              { type: 'padre', nombre: 'Testimonio Padre', desc: 'Vídeo de padre explicando cómo cambió la confianza de su hijo' },
+              { type: 'padre', nombre: 'Testimonio Padre 2', desc: 'Vídeo de padre sobre la atención individualizada recibida' },
+              { type: 'jugador', nombre: 'Testimonio Jugador', desc: 'Vídeo de jugador sobre su experiencia en el Clínic' },
+              { type: 'jugador', nombre: 'Testimonio Jugador 2', desc: 'Vídeo de jugador sobre mejora de confianza' },
+            ].map((test, idx) => (
+              <Card key={idx} className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 overflow-hidden">
+                <div className="bg-gradient-to-br from-primary/20 to-accent/20 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/30 mb-4 cursor-pointer hover:from-primary/30 hover:to-accent/30 transition-all">
+                  <Play className="w-12 h-12 text-primary/60" />
                 </div>
+                <p className="text-xs text-accent mb-2 uppercase" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
+                  {test.type === 'padre' ? '👨‍👩‍👧 Padre' : '⚽ Jugador'}
+                </p>
                 <h3 className="text-lg text-primary mb-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
-                  {player.name}
+                  {test.nombre}
                 </h3>
                 <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                  {player.story}
+                  {test.desc}
                 </p>
               </Card>
             ))}
@@ -191,50 +210,43 @@ export default function Home() {
         </div>
       </section>
 
-      {/* BLOQUE 5: INFORMACIÓN PRÁCTICA */}
-      <section className="py-12 md:py-16 bg-primary/5">
+      {/* BLOQUE 6: AUTORIDAD - DATOS VISUALES */}
+      <section className="py-12 md:py-16 bg-white">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            Información del Clínic
+            +1.000 jugadores acompañados desde 2019
           </h2>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: MapPin, label: '📍 Ubicación', value: 'Les Fonts (Terrassa)' },
-              { icon: Users, label: '⚽ Edades', value: 'Desde 7 años' },
-              { icon: Calendar, label: '🕓 Horario', value: 'Tarde' },
-              { icon: CheckCircle2, label: '📅 Sesiones', value: 'Packs de 5 a 25' },
-              { icon: Users, label: '👥 Grupos', value: 'Reducidos' },
-              { icon: Trophy, label: '🥤 Incluye', value: 'Bebida + Merienda + Camiseta' },
-            ].map((item, idx) => (
-              <Card key={idx} className="p-6 border-2 border-border hover:border-primary transition-colors duration-300">
-                <div className="flex items-start gap-4">
-                  <item.icon className="w-8 h-8 text-primary flex-shrink-0" />
-                  <div>
-                    <p className="text-sm text-muted-foreground mb-1" style={{ fontFamily: "Inter, sans-serif" }}>
-                      {item.label}
-                    </p>
-                    <p className="text-base text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
-                      {item.value}
-                    </p>
-                  </div>
-                </div>
+              { numero: '1.000+', label: 'Jugadores acompañados' },
+              { numero: '5+', label: 'Años de experiencia' },
+              { numero: '80%', label: 'Familias que repiten' },
+              { numero: '100%', label: 'Satisfacción' },
+            ].map((stat, idx) => (
+              <Card key={idx} className="p-6 text-center border-2 border-border hover:border-accent transition-colors duration-300">
+                <p className="text-4xl text-accent mb-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
+                  {stat.numero}
+                </p>
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+                  {stat.label}
+                </p>
               </Card>
             ))}
           </div>
         </div>
       </section>
 
-      {/* BLOQUE 6: MARC UCEDA */}
-      <section className="py-12 md:py-16 bg-white">
+      {/* BLOQUE 7: MARC UCEDA - MAYOR PESO VISUAL */}
+      <section className="py-12 md:py-16 bg-primary/5">
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-            {/* Imagen */}
+            {/* Imagen Grande */}
             <div className="order-2 lg:order-1">
-              <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-xl h-64 md:h-80 flex items-center justify-center border-2 border-dashed border-primary/20">
+              <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-xl h-80 md:h-96 flex items-center justify-center border-2 border-dashed border-primary/20">
                 <div className="text-center">
-                  <Trophy className="w-16 h-16 text-primary/40 mx-auto mb-4" />
-                  <p className="text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Retrato de Marc Uceda</p>
+                  <Trophy className="w-20 h-20 text-primary/40 mx-auto mb-4" />
+                  <p className="text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Fotografía: Marc Uceda</p>
                 </div>
               </div>
             </div>
@@ -261,26 +273,34 @@ export default function Home() {
         </div>
       </section>
 
-      {/* BLOQUE 7: PRUEBA SOCIAL */}
-      <section className="py-12 md:py-16 bg-primary/5">
+      {/* BLOQUE 8: HISTORIAS REALES */}
+      <section className="py-12 md:py-16 bg-white">
         <div className="container">
-          <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            Más de 1.000 jugadores han confiado en SAFT.
+          <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+            Historias reales de jugadores
           </h2>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
+          <p className="text-lg text-muted-foreground text-center max-w-2xl mx-auto mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
+            Cada jugador tiene un camino diferente. Nuestro trabajo consiste en acompañarle a recorrer el suyo.
+          </p>
+
+          {/* Grid de Historias */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { numero: '1.000+', label: 'Jugadores acompañados' },
-              { numero: '5+', label: 'Años activos' },
-              { numero: '100%', label: 'Familias satisfechas' },
-              { numero: '∞', label: 'Historias de éxito' },
-            ].map((stat, idx) => (
-              <Card key={idx} className="p-6 text-center border-2 border-border hover:border-accent transition-colors duration-300">
-                <p className="text-3xl md:text-4xl text-accent mb-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
-                  {stat.numero}
+              { name: 'Iván Surkov', club: 'UE Cornellà', story: 'Recuperó confianza y mejoró su rendimiento' },
+            ].map((player, idx) => (
+              <Card key={idx} className="p-6 border-2 border-border hover:border-accent transition-colors duration-300">
+                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
+                  <Trophy className="w-12 h-12 text-primary/40" />
+                </div>
+                <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
+                  {player.name}
+                </h3>
+                <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>
+                  {player.club}
                 </p>
-                <p className="text-sm md:text-base text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                  {stat.label}
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+                  {player.story}
                 </p>
               </Card>
             ))}
@@ -288,42 +308,33 @@ export default function Home() {
         </div>
       </section>
 
-      {/* BLOQUE 8: TESTIMONIOS */}
-      <section className="py-12 md:py-16 bg-white">
+      {/* BLOQUE 9: QUÉ TRABAJAMOS */}
+      <section className="py-12 md:py-16 bg-primary/5">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            Lo que dicen las familias.
+            Qué trabajamos en el Summer Clinic
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              {
-                nombre: 'María García',
-                relacion: 'Madre de Alejandro (10 años)',
-                testimonio: 'Mi hijo volvió con una confianza que no tenía antes. Marc no solo le enseña fútbol, le enseña a creer en sí mismo.',
-              },
-              {
-                nombre: 'Juan López',
-                relacion: 'Padre de Sofia (12 años)',
-                testimonio: 'La atención individualizada es lo que marca la diferencia. Sofia recibió correcciones específicas que le ayudaron a mejorar mucho.',
-              },
-              {
-                nombre: 'Carmen Rodríguez',
-                relacion: 'Madre de David (9 años)',
-                testimonio: 'Volvemos cada verano. El ambiente, el profesionalismo y la dedicación de Marc son incomparables. Totalmente recomendado.',
-              },
-            ].map((testimonial, idx) => (
-              <Card key={idx} className="p-6 border-2 border-border hover:shadow-lg transition-all duration-300">
-                <p className="text-muted-foreground italic mb-4" style={{ fontFamily: "Inter, sans-serif" }}>
-                  "{testimonial.testimonio}"
-                </p>
-                <div className="border-t border-border pt-4">
-                  <p className="text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
-                    {testimonial.nombre}
-                  </p>
-                  <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                    {testimonial.relacion}
-                  </p>
+              { icon: Flame, title: 'Confianza', desc: 'Recuperar la seguridad en sí mismo dentro del campo.' },
+              { icon: Trophy, title: 'Toma de decisiones', desc: 'Entender cuándo pasar, cuándo driblar, cuándo disparar.' },
+              { icon: Users, title: 'Correcciones específicas', desc: 'Trabajar los aspectos técnicos y tácticos que necesita cada uno.' },
+              { icon: CheckCircle2, title: 'Hábitos', desc: 'Desarrollar disciplina y profesionalismo desde joven.' },
+              { icon: Trophy, title: 'Comprensión del juego', desc: 'Entender por qué entrenan bien pero no lo muestran en partidos.' },
+              { icon: Users, title: 'Mentalidad', desc: 'Desarrollar la actitud correcta para competir y mejorar.' },
+            ].map((item, idx) => (
+              <Card key={idx} className="p-6 border-2 border-border hover:border-accent transition-colors duration-300">
+                <div className="flex items-start gap-4">
+                  <item.icon className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
+                  <div>
+                    <h3 className="text-base text-primary mb-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
+                      {item.title}
+                    </h3>
+                    <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+                      {item.desc}
+                    </p>
+                  </div>
                 </div>
               </Card>
             ))}
@@ -331,7 +342,41 @@ export default function Home() {
         </div>
       </section>
 
-      {/* BLOQUE 9: FAQ */}
+      {/* BLOQUE 10: INFORMACIÓN PRÁCTICA */}
+      <section className="py-12 md:py-16 bg-white">
+        <div className="container">
+          <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+            Información práctica
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+            {[
+              { icon: MapPin, label: '📍 Ubicación', value: 'Les Fonts (Terrassa)' },
+              { icon: Users, label: '⚽ Edades', value: 'Desde 7 años' },
+              { icon: Calendar, label: '🕓 Horario', value: 'Tarde' },
+              { icon: CheckCircle2, label: '📅 Sesiones', value: 'Packs de 5 a 25' },
+              { icon: Users, label: '👥 Grupos', value: 'Reducidos' },
+              { icon: Trophy, label: '🥤 Incluye', value: 'Bebida + Merienda + Camiseta' },
+            ].map((item, idx) => (
+              <Card key={idx} className="p-6 border-2 border-border hover:border-primary transition-colors duration-300">
+                <div className="flex items-start gap-4">
+                  <item.icon className="w-8 h-8 text-primary flex-shrink-0" />
+                  <div>
+                    <p className="text-sm text-muted-foreground mb-1" style={{ fontFamily: "Inter, sans-serif" }}>
+                      {item.label}
+                    </p>
+                    <p className="text-base text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
+                      {item.value}
+                    </p>
+                  </div>
+                </div>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* BLOQUE 11: FAQ */}
       <section className="py-12 md:py-16 bg-primary/5">
         <div className="container max-w-3xl">
           <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
@@ -342,16 +387,16 @@ export default function Home() {
         </div>
       </section>
 
-      {/* BLOQUE 10: CIERRE + FORMULARIO FINAL */}
+      {/* BLOQUE 12: CTA FINAL - REESCRITO */}
       <section className="py-12 md:py-16 bg-primary text-primary-foreground">
         <div className="container">
           <div className="max-w-2xl mx-auto">
             <h2 className="text-3xl md:text-4xl mb-6 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-              Hablemos sobre tu hijo.
+              Descubre si el SAFT Summer Clinic encaja con tu hijo o hija.
             </h2>
 
             <p className="text-lg leading-relaxed text-primary-foreground/90 text-center mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
-              Déjanos tus datos y te explicaremos cómo trabajamos, resolveremos tus dudas y valoraremos si este Summer Clinic encaja realmente con lo que necesita.
+              Déjanos tus datos y te llamaremos personalmente para resolver tus dudas, explicarte cómo trabajamos y ayudarte a valorar si este Summer Clinic es la mejor opción para este verano.
             </p>
 
             <div id="formulario-cierre" className="bg-white text-foreground rounded-xl p-6 md:p-8">
