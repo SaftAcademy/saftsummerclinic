@@ -41,14 +41,14 @@ export default function Home() {
               </h1>
 
               <p className="text-lg md:text-xl leading-relaxed text-primary-foreground/90" style={{ fontFamily: 'Inter, sans-serif' }}>
-                Este verano ayudamos a jóvenes futbolistas a llegar mejor preparados a septiembre mediante un seguimiento individualizado que desarrolla su confianza, su mentalidad y su rendimiento dentro y fuera del campo.
+                Durante la temporada no siempre puedes controlar qué recibe tu hijo. Pero el verano sí depende de ti. Le ayudamos a aprovechar julio de forma inteligente para llegar a septiembre con más confianza, mejores hábitos y una comprensión más clara de su juego.
               </p>
 
               {/* Prueba Social Rápida */}
               <div className="space-y-3 pt-4">
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1" />
-                  <span className="text-base" style={{ fontFamily: 'Inter, sans-serif' }}>Más de 800 jugadores entrenados desde 2020</span>
+                  <span className="text-base" style={{ fontFamily: 'Inter, sans-serif' }}>+1.000 jugadores acompañados desde 2019</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1" />
@@ -81,19 +81,19 @@ export default function Home() {
             {/* Contenido */}
             <div className="space-y-6 order-2 lg:order-1">
               <h2 className="text-3xl md:text-4xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-                El verano puede marcar la diferencia.
+                Julio es uno de los pocos momentos del año donde tú decides.
               </h2>
 
               <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                Muchos jugadores pasan semanas sin recibir correcciones, sin competir y sin trabajar aspectos importantes de su desarrollo. Cuando vuelven en septiembre necesitan recuperar ritmo, confianza y sensaciones.
+                Durante la temporada hay muchas cosas que no dependen de ti. No decides los minutos que juega. No decides cómo entrena. No decides qué atención recibe.
               </p>
 
               <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                Otros aprovechan ese tiempo para seguir creciendo.
+                Pero durante el verano sí puedes elegir el entorno que le ayudará a seguir creciendo.
               </p>
 
               <p className="text-lg leading-relaxed text-muted-foreground font-600" style={{ fontFamily: "Inter, sans-serif" }}>
-                No se trata de entrenar más. Se trata de aprovechar mejor el verano.
+                No se trata de entrenar más. Se trata de aprovechar mejor ese tiempo.
               </p>
             </div>
 
@@ -114,22 +114,22 @@ export default function Home() {
       <section className="py-12 md:py-16 bg-primary/5">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            Cada jugador necesita algo diferente.
+            Lo que funciona para un jugador no siempre funciona para otro.
           </h2>
 
           <p className="text-lg text-muted-foreground text-center max-w-2xl mx-auto mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
-            En SAFT creemos que no todos los jugadores aprenden igual ni necesitan lo mismo. Por eso trabajamos con grupos reducidos y atención individualizada para entender qué necesita cada jugador y ayudarle a progresar.
+            Algunos necesitan corregir aspectos técnicos. Otros recuperar confianza. Otros entender por qué entrenan bien pero luego no consiguen mostrarlo en los partidos. Por eso trabajamos con grupos reducidos y atención individualizada. Porque antes de ayudar a mejorar, primero hay que entender qué necesita cada jugador.
           </p>
 
           {/* Grid de Beneficios */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
             {[
-              { icon: Users, title: 'Atención individualizada', desc: 'Cada jugador recibe seguimiento personalizado' },
-              { icon: Trophy, title: 'Correcciones constantes', desc: 'Feedback directo en cada sesión' },
-              { icon: CheckCircle2, title: 'Seguimiento real', desc: 'Evolución documentada y comunicada' },
-              { icon: Flame, title: 'Desarrollo de confianza', desc: 'Mentalidad ganadora y autoestima' },
-              { icon: Users, title: 'Mejora de hábitos', desc: 'Disciplina y profesionalismo' },
-              { icon: Trophy, title: 'Entorno profesional', desc: 'Metodología de alto rendimiento' },
+              { icon: Users, title: 'Atención individualizada', desc: 'Tu hijo recibe la atención que normalmente se pierde en grupos masificados.' },
+              { icon: Trophy, title: 'Correcciones específicas', desc: 'Trabajamos sobre los aspectos que más necesita mejorar.' },
+              { icon: Flame, title: 'Confianza', desc: 'Buscamos que el jugador vuelva a sentirse capaz dentro del campo.' },
+              { icon: CheckCircle2, title: 'Preparación', desc: 'Le ayudamos a llegar mejor preparado al inicio de la temporada.' },
+              { icon: Users, title: 'Grupos reducidos', desc: 'Más interacción, más correcciones y más aprendizaje.' },
+              { icon: Trophy, title: 'Entorno profesional', desc: 'Un entorno diseñado para ayudarle a crecer como futbolista.' },
             ].map((benefit, idx) => (
               <Card
                 key={idx}
@@ -159,38 +159,34 @@ export default function Home() {
         </div>
       </section>
 
-      {/* BLOQUE 4: CASO DANIELA */}
+      {/* BLOQUE 4: HISTORIAS REALES */}
       <section className="py-12 md:py-16 bg-white">
         <div className="container">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
-            {/* Imagen */}
-            <div>
-              <div className="bg-gradient-to-br from-accent/10 to-primary/10 rounded-xl h-64 md:h-80 flex items-center justify-center border-2 border-dashed border-accent/20">
-                <div className="text-center">
-                  <Trophy className="w-16 h-16 text-accent/40 mx-auto mb-4" />
-                  <p className="text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Fotografía de Daniela</p>
+          <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+            Historias reales de jugadores
+          </h2>
+
+          <p className="text-lg text-muted-foreground text-center max-w-2xl mx-auto mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
+            Cada jugador tiene un camino diferente. Nuestro trabajo consiste en acompañarle a recorrer el suyo.
+          </p>
+
+          {/* Grid de Historias */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              { name: 'Iván Surkov', story: 'Recuperó confianza y mejoró su rendimiento' },
+            ].map((player, idx) => (
+              <Card key={idx} className="p-6 border-2 border-border hover:border-accent transition-colors duration-300">
+                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
+                  <Trophy className="w-12 h-12 text-primary/40" />
                 </div>
-              </div>
-            </div>
-
-            {/* Contenido */}
-            <div className="space-y-6">
-              <h2 className="text-3xl md:text-4xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-                Un ejemplo de lo que puede ocurrir cuando un jugador recibe el acompañamiento adecuado.
-              </h2>
-
-              <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                Daniela empezó siendo una jugadora más dentro del programa.
-              </p>
-
-              <p className="text-xl text-accent" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-                Hoy forma parte del FC Barcelona.
-              </p>
-
-              <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                Cada jugador tiene un camino diferente. Nuestro trabajo consiste en ayudarle a recorrer el suyo.
-              </p>
-            </div>
+                <h3 className="text-lg text-primary mb-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
+                  {player.name}
+                </h3>
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+                  {player.story}
+                </p>
+              </Card>
+            ))}
           </div>
         </div>
       </section>
@@ -204,12 +200,12 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { icon: Calendar, label: 'Fechas', value: 'Del 1 al 31 de julio' },
-              { icon: Calendar, label: 'Horarios', value: 'Mañana y tarde' },
-              { icon: Users, label: 'Edades', value: 'Desde 7 años' },
-              { icon: MapPin, label: 'Ubicación', value: 'Barcelona' },
-              { icon: DollarSign, label: 'Precio', value: 'Consultar' },
-              { icon: CheckCircle2, label: 'Plazas', value: 'Limitadas' },
+              { icon: MapPin, label: '📍 Ubicación', value: 'Les Fonts (Terrassa)' },
+              { icon: Users, label: '⚽ Edades', value: 'Desde 7 años' },
+              { icon: Calendar, label: '🕓 Horario', value: 'Tarde' },
+              { icon: CheckCircle2, label: '📅 Sesiones', value: 'Packs de 5 a 25' },
+              { icon: Users, label: '👥 Grupos', value: 'Reducidos' },
+              { icon: Trophy, label: '🥤 Incluye', value: 'Bebida + Merienda + Camiseta' },
             ].map((item, idx) => (
               <Card key={idx} className="p-6 border-2 border-border hover:border-primary transition-colors duration-300">
                 <div className="flex items-start gap-4">
@@ -246,15 +242,19 @@ export default function Home() {
             {/* Contenido */}
             <div className="space-y-6 order-1 lg:order-2">
               <h2 className="text-3xl md:text-4xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-                La persona detrás del proyecto.
+                Detrás de cada jugador hay una historia diferente.
               </h2>
 
               <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                Soy Marc Uceda. Desde 2020 he acompañado a cientos de jóvenes futbolistas en su desarrollo deportivo y personal.
+                Soy Marc Uceda. Desde 2019 he acompañado a más de 1.000 jugadores y a sus familias en su desarrollo deportivo y personal.
               </p>
 
               <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                Mi trabajo no consiste únicamente en enseñar fútbol. Consiste en entender qué necesita cada jugador para ayudarle a crecer con confianza, mentalidad y herramientas que le acompañen durante toda su trayectoria.
+                Y si hay algo que he aprendido es que muchas veces el problema no es la falta de esfuerzo. Es no entender exactamente qué necesita cada jugador para avanzar.
+              </p>
+
+              <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+                Por eso nuestro trabajo no consiste únicamente en enseñar fútbol. Consiste en observar, entender y acompañar.
               </p>
             </div>
           </div>
@@ -265,13 +265,13 @@ export default function Home() {
       <section className="py-12 md:py-16 bg-primary/5">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            Más de 800 jugadores han confiado en SAFT.
+            Más de 1.000 jugadores han confiado en SAFT.
           </h2>
 
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { numero: '800+', label: 'Jugadores entrenados' },
-              { numero: '4+', label: 'Años activos' },
+              { numero: '1.000+', label: 'Jugadores acompañados' },
+              { numero: '5+', label: 'Años activos' },
               { numero: '100%', label: 'Familias satisfechas' },
               { numero: '∞', label: 'Historias de éxito' },
             ].map((stat, idx) => (
@@ -347,11 +347,11 @@ export default function Home() {
         <div className="container">
           <div className="max-w-2xl mx-auto">
             <h2 className="text-3xl md:text-4xl mb-6 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-              Las plazas son limitadas.
+              Hablemos sobre tu hijo.
             </h2>
 
             <p className="text-lg leading-relaxed text-primary-foreground/90 text-center mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
-              Si quieres conocer todos los detalles del Clínic de Alto Rendimiento SAFT Julio 2026, déjanos tus datos y te llamaremos personalmente.
+              Déjanos tus datos y te explicaremos cómo trabajamos, resolveremos tus dudas y valoraremos si este Summer Clinic encaja realmente con lo que necesita.
             </p>
 
             <div id="formulario-cierre" className="bg-white text-foreground rounded-xl p-6 md:p-8">

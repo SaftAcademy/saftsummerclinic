@@ -36,6 +36,26 @@ const faqItems = [
     pregunta: '¿Las plazas son limitadas?',
     respuesta: 'Sí. Mantenemos grupos reducidos para garantizar atención individualizada. Por eso es importante que te inscribas cuanto antes si estás interesado.',
   },
+  {
+    id: 'entrenan-bien',
+    pregunta: '¿Por qué algunos jugadores entrenan bien pero luego no consiguen mostrarlo en los partidos?',
+    respuesta: 'Es uno de los problemas más comunes. Muchas veces el jugador domina técnicamente pero le falta confianza, mentalidad o comprensión táctica. En el Clínic trabajamos estos aspectos de forma específica.',
+  },
+  {
+    id: 'confianza',
+    pregunta: '¿Qué pasa si mi hijo ha perdido confianza?',
+    respuesta: 'La confianza es uno de nuestros pilares. Trabajamos en un entorno seguro donde el jugador recibe correcciones constructivas y reconocimiento de sus avances. Esto ayuda a recuperar la seguridad en sí mismo.',
+  },
+  {
+    id: 'necesita-mejorar',
+    pregunta: '¿Cómo sé qué necesita mejorar realmente?',
+    respuesta: 'Durante el Clínic hacemos una evaluación inicial de cada jugador. Marc y su equipo identifican los aspectos técnicos, tácticos y mentales a trabajar, y te lo comunicamos en detalle.',
+  },
+  {
+    id: 'destaca',
+    pregunta: '¿Qué ocurre si un jugador destaca especialmente?',
+    respuesta: 'Los jugadores con potencial pueden ser valorados para acceder a otros programas de desarrollo de SAFT Academy o a SAFT Elite Management. Pero esto se evalúa caso a caso sin promesas previas.',
+  },
 ];
 
 export default function FAQAccordion() {
