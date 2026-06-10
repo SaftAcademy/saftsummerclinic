@@ -33,6 +33,15 @@ export const leads = mysqlTable("leads", {
   edadJugador: int("edadJugador").notNull(),
   telefono: varchar("telefono", { length: 20 }).notNull(),
   email: varchar("email", { length: 320 }).notNull(),
+  // UTM parameters para atribución de campañas
+  utmSource: varchar("utmSource", { length: 255 }),
+  utmMedium: varchar("utmMedium", { length: 255 }),
+  utmCampaign: varchar("utmCampaign", { length: 255 }),
+  utmContent: varchar("utmContent", { length: 255 }),
+  utmTerm: varchar("utmTerm", { length: 255 }),
+  // Lead source tracking
+  leadSource: varchar("leadSource", { length: 255 }).default("landing_saft_summer_clinic_2026").notNull(),
+  // Timestamps exactos
   createdAt: timestamp("createdAt").defaultNow().notNull(),
   updatedAt: timestamp("updatedAt").defaultNow().onUpdateNow().notNull(),
 });

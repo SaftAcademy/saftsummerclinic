@@ -1,9 +1,10 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
 import { trpc } from '@/lib/trpc';
+import { captureUTMParams, fireMetaLeadEvent } from '@/lib/utm';
 
 interface FormularioLeadProps {
   variant?: 'hero' | 'cierre';
@@ -17,8 +18,22 @@ export default function FormularioLead({ variant = 'hero' }: FormularioLeadProps
     telefono: '',
     email: '',
   });
+
+  const [utmParams, setUtmParams] = useState({
+    utmSource: null as string | null,
+    utmMedium: null as string | null,
+    utmCampaign: null as string | null,
+    utmContent: null as string | null,
+    utmTerm: null as string | null,
+  });
   
   const createLeadMutation = trpc.leads.create.useMutation();
+
+  // Capturar UTMs al montar el componente
+  useEffect(() => {
+    const params = captureUTMParams();
+    setUtmParams(params);
+  }, []);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const { name, value } = e.target;
@@ -44,9 +59,24 @@ export default function FormularioLead({ variant = 'hero' }: FormularioLeadProps
         edadJugador: parseInt(formData.edadJugador),
         telefono: formData.telefono,
         email: formData.email,
+        // Enviar UTMs
+        utmSource: utmParams.utmSource,
+        utmMedium: utmParams.utmMedium,
+        utmCampaign: utmParams.utmCampaign,
+        utmContent: utmParams.utmContent,
+        utmTerm: utmParams.utmTerm,
       });
 
       if (result.success) {
+        // Disparar evento Lead en Meta Pixel
+        fireMetaLeadEvent({
+          nombrePadre: formData.nombrePadre,
+          nombreJugador: formData.nombreJugador,
+          email: formData.email,
+          telefono: formData.telefono,
+          edadJugador: parseInt(formData.edadJugador),
+        });
+
         toast.success('¡Perfecto! Te llamaremos pronto para explicarte todo sobre el Clínic.');
         
         // Limpiar formulario
