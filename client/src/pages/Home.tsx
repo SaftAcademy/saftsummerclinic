@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useAuth } from '@/_core/hooks/useAuth';
 import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import FormularioLead from '@/components/FormularioLead';
@@ -14,6 +15,10 @@ import { Flame, Users, Trophy, Calendar, MapPin, CheckCircle2, Play } from 'luci
  */
 
 export default function Home() {
+  // The userAuth hooks provides authentication state
+  // To implement login/logout functionality, simply call logout() or redirect to getLoginUrl()
+  let { user, loading, error, isAuthenticated, logout } = useAuth();
+
   const [expandedBenefit, setExpandedBenefit] = useState<string | null>(null);
 
   return (

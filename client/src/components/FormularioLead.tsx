@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
+import { trpc } from '@/lib/trpc';
 
 interface FormularioLeadProps {
   variant?: 'hero' | 'cierre';
@@ -17,7 +18,7 @@ export default function FormularioLead({ variant = 'hero' }: FormularioLeadProps
     email: '',
   });
   
-  const [isSubmitting, setIsSubmitting] = useState(false);
+  const createLeadMutation = trpc.leads.create.useMutation();
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const { name, value } = e.target;
@@ -36,30 +37,32 @@ export default function FormularioLead({ variant = 'hero' }: FormularioLeadProps
       return;
     }
 
-    setIsSubmitting(true);
-
     try {
-      // Simular envío del formulario
-      // En producción, esto se conectaría a un backend o servicio de CRM
-      console.log('Formulario enviado:', formData);
-      
-      // Simular delay de envío
-      await new Promise(resolve => setTimeout(resolve, 1000));
-      
-      toast.success('¡Perfecto! Te llamaremos pronto para explicarte todo sobre el Clínic.');
-      
-      // Limpiar formulario
-      setFormData({
-        nombrePadre: '',
-        nombreJugador: '',
-        edadJugador: '',
-        telefono: '',
-        email: '',
+      const result = await createLeadMutation.mutateAsync({
+        nombrePadre: formData.nombrePadre,
+        nombreJugador: formData.nombreJugador,
+        edadJugador: parseInt(formData.edadJugador),
+        telefono: formData.telefono,
+        email: formData.email,
       });
+
+      if (result.success) {
+        toast.success('¡Perfecto! Te llamaremos pronto para explicarte todo sobre el Clínic.');
+        
+        // Limpiar formulario
+        setFormData({
+          nombrePadre: '',
+          nombreJugador: '',
+          edadJugador: '',
+          telefono: '',
+          email: '',
+        });
+      } else {
+        toast.error('Hubo un error al guardar tus datos. Por favor, intenta de nuevo.');
+      }
     } catch (error) {
+      console.error('Error al crear lead:', error);
       toast.error('Hubo un error. Por favor, intenta de nuevo.');
-    } finally {
-      setIsSubmitting(false);
     }
   };
 
@@ -156,11 +159,11 @@ export default function FormularioLead({ variant = 'hero' }: FormularioLeadProps
 
       <Button
         type="submit"
-        disabled={isSubmitting}
+        disabled={createLeadMutation.isPending}
         className="w-full btn-accent py-3 text-base"
         style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 600 }}
       >
-        {isSubmitting ? 'Enviando...' : 'QUIERO RECIBIR INFORMACIÓN'}
+        {createLeadMutation.isPending ? 'Enviando...' : 'QUIERO RECIBIR INFORMACIÓN'}
       </Button>
 
       <p className="text-xs text-muted-foreground text-center" style={{ fontFamily: 'Inter, sans-serif' }}>
