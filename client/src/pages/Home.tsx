@@ -109,7 +109,7 @@ export default function Home() {
       <section className="py-12 md:py-16 bg-white">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            Más de 1.000 jugadores y jugadoras han confiado en SAFT desde 2019.
+            Más de 1.000 jugadores y jugadoras han pasado por SAFT desde 2019.
           </h2>
 
           <p className="text-lg text-muted-foreground text-center max-w-2xl mx-auto mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
@@ -132,8 +132,12 @@ export default function Home() {
       <section className="py-12 md:py-16 bg-primary/5">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            Dirigido por Marc Uceda
+            La persona que estará detrás del desarrollo de tu hijo o hija este verano.
           </h2>
+
+          <p className="text-xl text-primary text-center mb-8" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
+            Marc Uceda
+          </p>
 
           <p className="text-lg text-muted-foreground text-center max-w-2xl mx-auto mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
             Ex futbolista profesional internacional y entrenador UEFA PRO.
@@ -198,7 +202,44 @@ export default function Home() {
       </section>
 
       {/* ============================================================ */}
-      {/* BLOQUE 3.5: ¿POR QUÉ EL VERANO ES DIFERENTE? */}
+      {/* BLOQUE 3.5: SECCIÓN DE EMPATÍA */}
+      {/* ============================================================ */}
+      <section className="py-12 md:py-16 bg-white">
+        <div className="container max-w-3xl">
+          <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+            Quizás te has hecho alguna de estas preguntas
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+            {[
+              '¿Está mejorando realmente?',
+              '¿Necesita trabajar algo concreto?',
+              '¿Por qué entrena bien pero luego no consigue mostrarlo en los partidos?',
+              '¿Está aprovechando todo su potencial?',
+              '¿Cómo puedo ayudarle a seguir creciendo?',
+            ].map((pregunta, idx) => (
+              <div key={idx} className="flex items-start gap-3">
+                <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
+                <p className="text-base text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+                  {pregunta}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          <div className="bg-accent/10 rounded-xl p-8 text-center space-y-4">
+            <p className="text-lg text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+              Si alguna vez te has planteado alguna de estas preguntas, no eres el único.
+            </p>
+            <p className="text-lg text-primary font-semibold" style={{ fontFamily: "Inter, sans-serif" }}>
+              Cada verano hablamos con muchas familias que sienten exactamente lo mismo.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ============================================================ */}
+      {/* BLOQUE 3.6: ¿POR QUÉ EL VERANO ES DIFERENTE? */}
       {/* ============================================================ */}
       <section className="py-12 md:py-16 bg-white">
         <div className="container max-w-3xl">
@@ -307,21 +348,25 @@ export default function Home() {
             ¿Para quién es el SAFT Summer Clinic?
           </h2>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
+          <div className="space-y-6 max-w-3xl mx-auto">
+            <p className="text-lg text-muted-foreground text-center mb-8" style={{ fontFamily: "Inter, sans-serif" }}>
+              Este Summer Clinic puede ser para vosotros si...
+            </p>
+            <div className="grid grid-cols-1 gap-4">
             {[
-              'Para jugadores y jugadoras que sienten que todavía tienen margen para crecer.',
-              'Para familias que no quieren que el verano sea simplemente un paréntesis.',
-              'Para futbolistas que quieren llegar a septiembre con más confianza, más ritmo y mejor preparados.',
+              'Sientes que tu hijo o hija todavía tiene margen para crecer.',
+              'Te gustaría que aprovechara el verano de forma inteligente.',
+              'Crees que hay aspectos de su juego que podrían mejorar con más atención.',
+              'Quieres que llegue a septiembre con más confianza y mejor preparado.',
             ].map((item, idx) => (
-              <Card key={idx} className="p-6 border-2 border-border hover:border-accent transition-colors duration-300">
-                <div className="flex items-start gap-4">
-                  <CheckCircle2 className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
-                  <p className="text-base text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                    {item}
-                  </p>
-                </div>
-              </Card>
+              <div key={idx} className="flex items-start gap-4 p-4 rounded-lg bg-accent/5 border border-accent/20">
+                <CheckCircle2 className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
+                <p className="text-base text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+                  ✔ {item}
+                </p>
+              </div>
             ))}
+            </div>
           </div>
         </div>
       </section>
@@ -450,7 +495,26 @@ export default function Home() {
       </section>
 
       {/* ============================================================ */}
-      {/* BLOQUE 8: HISTORIAS REALES */}
+      {/* BLOQUE 8: MICROBLOQUE - PORQUE CADA JUGADOR ES DIFERENTE */}
+      {/* ============================================================ */}
+      <section className="py-12 md:py-16 bg-white">
+        <div className="container max-w-3xl">
+          <h2 className="text-3xl md:text-4xl text-primary mb-8 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+            Porque cada jugador es diferente.
+          </h2>
+
+          <p className="text-lg leading-relaxed text-muted-foreground text-center" style={{ fontFamily: "Inter, sans-serif" }}>
+            No todos los futbolistas necesitan lo mismo.
+          </p>
+
+          <p className="text-lg leading-relaxed text-muted-foreground text-center mt-6" style={{ fontFamily: "Inter, sans-serif" }}>
+            Por eso intentamos entender primero al jugador y después adaptar el trabajo a aquello que realmente puede ayudarle a mejorar.
+          </p>
+        </div>
+      </section>
+
+      {/* ============================================================ */}
+      {/* BLOQUE 9: HISTORIAS REALES */}
       {/* ============================================================ */}
       <section className="py-12 md:py-16 bg-white">
         <div className="container">
@@ -545,11 +609,15 @@ export default function Home() {
         <div className="container">
           <div className="max-w-2xl mx-auto">
             <h2 className="text-3xl md:text-4xl mb-6 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-              ¿Crees que este Summer Clinic puede ayudar a tu hijo o hija?
+              Hablemos de tu hijo o hija.
             </h2>
 
             <p className="text-lg leading-relaxed text-primary-foreground/90 text-center mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
-              Déjanos tus datos y te llamaremos personalmente para resolver tus dudas, explicarte cómo trabajamos y ayudarte a valorar si esta es la mejor opción para este verano.
+              Cada jugador tiene una situación diferente. Por eso preferimos hablar contigo, entender qué necesita y explicarte cómo podemos ayudarle este verano.
+            </p>
+
+            <p className="text-lg leading-relaxed text-primary-foreground/90 text-center mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
+              Déjanos tus datos y te llamaremos personalmente.
             </p>
 
             <div id="formulario-cierre" className="bg-white text-foreground rounded-xl p-6 md:p-8">
