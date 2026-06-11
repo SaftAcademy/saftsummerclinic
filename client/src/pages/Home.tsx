@@ -112,12 +112,11 @@ export default function Home() {
             {/* Slots Visuales */}
             <div className="space-y-4">
               {/* Foto Profesional */}
-              <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-xl h-72 md:h-80 flex items-center justify-center border-2 border-dashed border-primary/20">
-                <div className="text-center">
-                  <Trophy className="w-16 h-16 text-primary/40 mx-auto mb-4" />
-                  <p className="text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>📸 MARC_PLAYING_PROFESSIONAL</p>
-                </div>
-              </div>
+              <img
+                src="/manus-storage/MARC_PLAYING_PROFESSIONAL_optimized_680902ed.jpg"
+                alt="Marc Uceda como futbolista profesional internacional"
+                className="rounded-xl w-full h-72 md:h-80 object-cover shadow-lg"
+              />
 
               {/* Foto Entrenando */}
               <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-xl h-64 flex items-center justify-center border-2 border-dashed border-primary/20">
