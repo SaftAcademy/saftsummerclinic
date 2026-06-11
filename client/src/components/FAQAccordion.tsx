@@ -29,7 +29,7 @@ const faqItems = [
   {
     id: 'lluvia',
     pregunta: '¿Qué pasa si llueve?',
-    respuesta: 'El Clínic se realiza en instalaciones cubiertas y al aire libre. En caso de lluvia, contamos con espacios cubiertos para continuar con el entrenamiento sin interrupciones.',
+    respuesta: 'Se entrena exactamente igual. Estamos jugando al fútbol y si llueve, llueve. No hay espacios cubiertos. Se entrena como en cualquier campo de fútbol de España.'
   },
   {
     id: 'plazas',
