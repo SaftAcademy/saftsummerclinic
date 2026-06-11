@@ -36,7 +36,7 @@ export default function Home() {
             {/* Contenido Izquierda */}
             <div className="space-y-6">
               <h1 className="text-4xl md:text-5xl lg:text-6xl leading-tight" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 800 }}>
-                Tu hijo no será uno más este verano.
+                Lo que haga tu hijo o hija este verano puede marcar cómo empieza la próxima temporada.
               </h1>
 
               <p className="text-lg md:text-xl leading-relaxed text-primary-foreground/90" style={{ fontFamily: 'Inter, sans-serif' }}>
@@ -109,11 +109,11 @@ export default function Home() {
       <section className="py-12 md:py-16 bg-white">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            Más de 1.000 jugadores ya han pasado por SAFT
+            Más de 1.000 jugadores y jugadoras han confiado en SAFT desde 2019.
           </h2>
 
           <p className="text-lg text-muted-foreground text-center max-w-2xl mx-auto mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
-            Cada verano, jugadores y jugadoras de diferentes clubes y niveles entrenan con nosotros para seguir creciendo durante las vacaciones.
+            Cada verano, familias de distintos clubes y niveles confían en nosotros para seguir impulsando el desarrollo de sus hijos e hijas.
           </p>
 
           {/* Slot Visual: Foto Panorámica Grande */}
@@ -136,7 +136,7 @@ export default function Home() {
           </h2>
 
           <p className="text-lg text-muted-foreground text-center max-w-2xl mx-auto mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
-            Futbolista profesional internacional y entrenador UEFA PRO.
+            Ex futbolista profesional internacional y entrenador UEFA PRO.
           </p>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center mb-12">
@@ -162,18 +162,22 @@ export default function Home() {
             {/* Contenido */}
             <div className="space-y-6">
               <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                Marc Uceda ha desarrollado parte de su carrera como futbolista profesional a nivel internacional y actualmente dirige SAFT.
+                Marc Uceda conoce las exigencias del fútbol porque las ha vivido desde dentro.
               </p>
 
               <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                Desde 2019, más de 1.000 jugadores y jugadoras han pasado por sus programas de formación.
+                Tras desarrollar parte de su carrera como futbolista profesional a nivel internacional, hoy dirige SAFT y ayuda a jóvenes jugadores y jugadoras a seguir creciendo dentro y fuera del campo.
+              </p>
+
+              <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+                Desde 2019, más de 1.000 futbolistas han pasado por sus programas de formación.
               </p>
 
               {/* Badges */}
               <div className="space-y-3 pt-4">
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
-                  <span className="text-base text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Futbolista profesional internacional</span>
+                  <span className="text-base text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Ex futbolista profesional internacional</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
@@ -213,7 +217,7 @@ export default function Home() {
 
             <div className="space-y-4 py-6">
               <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más tiempo.</p>
-              <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más atención.</p>
+              <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad para detectar lo que realmente necesita cada jugador o jugadora.</p>
               <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad para corregir detalles.</p>
             </div>
 
@@ -249,10 +253,10 @@ export default function Home() {
           {/* Grid de Conceptos Específicos */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-12">
             {[
-              { icon: Target, title: 'Detectar puntos de mejora específicos', desc: 'Identificamos exactamente qué necesita mejorar cada jugador' },
-              { icon: CheckCircle2, title: 'Corregir errores que pasan desapercibidos', desc: 'Detalles técnicos y tácticos que durante la temporada suelen ignorarse' },
-              { icon: Heart, title: 'Mejorar la confianza dentro del campo', desc: 'Trabajamos para que el jugador se sienta más seguro' },
-              { icon: Zap, title: 'Desarrollar mejores decisiones de juego', desc: 'Entrenar la capacidad de tomar decisiones correctas en tiempo real' },
+              { icon: Target, title: 'Detectar aquello que está frenando su progresión', desc: 'Identificamos aspectos concretos que pueden estar limitando su desarrollo.' },
+              { icon: CheckCircle2, title: 'Corregir detalles que durante la temporada rara vez se trabajan', desc: 'Aprovechamos el verano para dedicar tiempo a aspectos que normalmente quedan en segundo plano.' },
+              { icon: Heart, title: 'Ayudarle a sentirse más seguro cuando compite', desc: 'La confianza no aparece sola. Se construye a través del trabajo y la comprensión del juego.' },
+              { icon: Zap, title: 'Tomar mejores decisiones cuando el partido exige pensar rápido', desc: 'Trabajamos situaciones reales para mejorar la lectura y comprensión del juego.' },
             ].map((item, idx) => (
               <Card key={idx} className="p-6 border-2 border-border hover:border-accent transition-colors duration-300">
                 <div className="flex items-start gap-4">
@@ -305,11 +309,9 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-4xl mx-auto">
             {[
-              'Jugadores que quieren mejorar durante el verano',
-              'Jugadoras que quieren seguir evolucionando',
-              'Futbolistas que quieren llegar mejor preparados a septiembre',
-              'Jugadores que buscan entrenamientos más específicos',
-              'Familias que quieren aprovechar el verano de forma productiva',
+              'Para jugadores y jugadoras que sienten que todavía tienen margen para crecer.',
+              'Para familias que no quieren que el verano sea simplemente un paréntesis.',
+              'Para futbolistas que quieren llegar a septiembre con más confianza, más ritmo y mejor preparados.',
             ].map((item, idx) => (
               <Card key={idx} className="p-6 border-2 border-border hover:border-accent transition-colors duration-300">
                 <div className="flex items-start gap-4">
@@ -387,7 +389,7 @@ export default function Home() {
             </p>
 
             <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-              Y algunos pueden llegar a ser valorados para <span className="text-primary font-semibold">SAFT Elite Management</span>.
+              Algunos jugadores continúan posteriormente en <span className="text-primary font-semibold">SAFT Academy</span> y otros pueden ser valorados para proyectos deportivos de nivel superior.
             </p>
 
             <div className="bg-accent/10 rounded-xl p-8 my-8">
@@ -543,11 +545,11 @@ export default function Home() {
         <div className="container">
           <div className="max-w-2xl mx-auto">
             <h2 className="text-3xl md:text-4xl mb-6 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-              Las plazas son limitadas
+              ¿Crees que este Summer Clinic puede ayudar a tu hijo o hija?
             </h2>
 
             <p className="text-lg leading-relaxed text-primary-foreground/90 text-center mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
-              Cada verano trabajamos con grupos reducidos para mantener la calidad de los entrenamientos. Si quieres conocer qué opción encaja mejor con tu hijo o hija, déjanos tus datos y te llamaremos personalmente.
+              Déjanos tus datos y te llamaremos personalmente para resolver tus dudas, explicarte cómo trabajamos y ayudarte a valorar si esta es la mejor opción para este verano.
             </p>
 
             <div id="formulario-cierre" className="bg-white text-foreground rounded-xl p-6 md:p-8">
