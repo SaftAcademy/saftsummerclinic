@@ -430,11 +430,11 @@ export default function Home() {
             </p>
 
             <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-              Si la mejoría es significativa, pueden continuar en <span className="text-primary font-semibold">SAFT Academy</span>.
+              Algunos continúan con nosotros en <span className="text-primary font-semibold">SAFT Academy</span>.
             </p>
 
             <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-              Si detectamos un nivel excepcional, pueden ser valorados para <span className="text-primary font-semibold">SAFT Elite Agency</span>, nuestro proyecto de gestión deportiva.
+              Y otros forman parte de <span className="text-primary font-semibold">SAFT Elite Agency</span>, nuestro proyecto de gestión deportiva.
             </p>
 
             <div className="bg-accent/10 rounded-xl p-8 my-8">
