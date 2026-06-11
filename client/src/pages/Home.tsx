@@ -28,7 +28,7 @@ export default function Home() {
       <BotónCTASticky formularioId="formulario-hero" />
 
       {/* ============================================================ */}
-      {/* BLOQUE 1: HERO */}
+      {/* BLOQUE 1: HERO + FORMULARIO INMEDIATO */}
       {/* ============================================================ */}
       <section className="bg-gradient-to-b from-primary to-primary/95 text-primary-foreground pt-8 pb-12 md:pt-12 md:pb-16">
         <div className="container">
@@ -58,47 +58,13 @@ export default function Home() {
                   <span className="text-base" style={{ fontFamily: 'Inter, sans-serif' }}>Entrenadores UEFA</span>
                 </div>
               </div>
-
-              {/* CTA Button */}
-              <div className="pt-4">
-                <Button 
-                  className="bg-accent text-accent-foreground hover:bg-accent/90 px-8 py-3 text-lg" 
-                  style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 600 }}
-                  onClick={() => document.getElementById('formulario-hero')?.scrollIntoView({ behavior: 'smooth' })}
-                >
-                  QUIERO RECIBIR INFORMACIÓN
-                </Button>
-              </div>
             </div>
 
-            {/* Slot Visual Derecha */}
-            <div className="space-y-4">
-              {/* Foto Horizontal */}
-              <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-xl h-72 md:h-80 flex items-center justify-center border-2 border-dashed border-primary/20">
-                <div className="text-center">
-                  <Trophy className="w-16 h-16 text-primary/40 mx-auto mb-4" />
-                  <p className="text-primary-foreground/60" style={{ fontFamily: "Inter, sans-serif" }}>📸 HERO_IMAGE</p>
-                </div>
-              </div>
-
-              {/* Vídeo Vertical (Opcional) */}
-              <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-xl h-48 flex items-center justify-center border-2 border-dashed border-primary/20">
-                <div className="text-center">
-                  <Play className="w-12 h-12 text-primary/40 mx-auto mb-2" />
-                  <p className="text-primary-foreground/60 text-sm" style={{ fontFamily: "Inter, sans-serif" }}>🎥 HERO_VIDEO (opcional)</p>
-                </div>
-              </div>
+            {/* Formulario Derecha - INMEDIATO */}
+            <div id="formulario-hero" className="bg-white text-foreground rounded-xl p-6 md:p-8 shadow-xl h-fit">
+              <h2 className="text-2xl mb-6" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 700 }}>Solicita información</h2>
+              <FormularioLead variant="hero" />
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Formulario Hero Visible */}
-      <section className="bg-primary/5 py-12 md:py-16">
-        <div className="container max-w-2xl">
-          <div id="formulario-hero" className="bg-white text-foreground rounded-xl p-6 md:p-8 shadow-xl">
-            <h2 className="text-2xl mb-6" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 700 }}>Solicita información</h2>
-            <FormularioLead variant="hero" />
           </div>
         </div>
       </section>
@@ -163,37 +129,33 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Contenido */}
+            {/* Contenido - SIMPLIFICADO */}
             <div className="space-y-6">
               <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
                 Marc Uceda conoce las exigencias del fútbol porque las ha vivido desde dentro.
               </p>
 
               <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                Tras desarrollar parte de su carrera como futbolista profesional a nivel internacional, hoy dirige SAFT y ayuda a jóvenes jugadores y jugadoras a seguir creciendo dentro y fuera del campo.
+                Tras desarrollar parte de su carrera como futbolista profesional a nivel internacional, hoy ayuda a jóvenes jugadores y jugadoras a seguir creciendo dentro y fuera del campo.
               </p>
 
-              <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                Desde 2019, más de 1.000 futbolistas han pasado por sus programas de formación.
-              </p>
-
-              {/* Badges */}
+              {/* Badges - PROTAGONISMO VISUAL */}
               <div className="space-y-3 pt-4">
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
-                  <span className="text-base text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Ex futbolista profesional internacional</span>
+                  <span className="text-base text-muted-foreground font-semibold" style={{ fontFamily: "Inter, sans-serif" }}>Ex futbolista profesional internacional</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
-                  <span className="text-base text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Entrenador UEFA PRO</span>
+                  <span className="text-base text-muted-foreground font-semibold" style={{ fontFamily: "Inter, sans-serif" }}>Entrenador UEFA PRO</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
-                  <span className="text-base text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Fundador de SAFT</span>
+                  <span className="text-base text-muted-foreground font-semibold" style={{ fontFamily: "Inter, sans-serif" }}>Fundador de SAFT</span>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
-                  <span className="text-base text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>+1.000 jugadores desde 2019</span>
+                  <span className="text-base text-muted-foreground font-semibold" style={{ fontFamily: "Inter, sans-serif" }}>+1.000 jugadores desde 2019</span>
                 </div>
               </div>
             </div>
@@ -416,25 +378,21 @@ export default function Home() {
       </section>
 
       {/* ============================================================ */}
-      {/* BLOQUE 6.5: EL SUMMER CLINIC ES SOLO EL COMIENZO */}
+      {/* BLOQUE 6.5: ¿Y DESPUÉS DEL VERANO? */}
       {/* ============================================================ */}
       <section className="py-12 md:py-16 bg-white">
         <div className="container max-w-3xl">
           <h2 className="text-3xl md:text-4xl text-primary mb-8 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            El Summer Clinic es solo el comienzo
+            ¿Y después del verano?
           </h2>
 
           <div className="space-y-6 text-center">
             <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-              Algunos jugadores entrenan con nosotros únicamente durante el verano.
+              Algunos jugadores continúan entrenando con nosotros.
             </p>
 
             <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-              Algunos continúan con nosotros en <span className="text-primary font-semibold">SAFT Academy</span>.
-            </p>
-
-            <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-              Y otros forman parte de <span className="text-primary font-semibold">SAFT Elite Agency</span>, nuestro proyecto de gestión deportiva.
+              Otros simplemente aprovechan el Summer Clinic para seguir creciendo durante las vacaciones.
             </p>
 
             <div className="bg-accent/10 rounded-xl p-8 my-8">
@@ -526,28 +484,87 @@ export default function Home() {
             Jugadores que han pasado por SAFT Summer Clinic.
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {[1, 2, 3].map((idx) => (
-              <Card key={idx} className="p-6 border-2 border-border hover:border-accent transition-colors duration-300">
-                {/* Slot para Fotografía */}
+          <div className="space-y-12">
+            {/* Caso Real 1 + Video Padre */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-1">
                 <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
                   <div className="text-center">
                     <Trophy className="w-12 h-12 text-primary/40 mx-auto mb-2" />
-                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>📸 PLAYER_CASE_{idx}</p>
+                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>📸 PLAYER_CASE_1</p>
                   </div>
                 </div>
-
-                <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
-                  Nombre del jugador
-                </h3>
-                <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>
-                  Club/Edad
-                </p>
-                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                  Breve historia de su progreso y resultado conseguido.
-                </p>
+                <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Nombre del jugador</h3>
+                <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>Club/Edad</p>
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Breve historia de su progreso.</p>
               </Card>
-            ))}
+              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-2">
+                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
+                  <div className="text-center">
+                    <Play className="w-12 h-12 text-primary/40 mx-auto mb-2" />
+                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>🎥 PARENT_VIDEO_1</p>
+                  </div>
+                </div>
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Testimonio Padre</p>
+              </Card>
+            </div>
+
+            {/* Video Jugador + Caso Real 2 */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-2">
+                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
+                  <div className="text-center">
+                    <Play className="w-12 h-12 text-primary/40 mx-auto mb-2" />
+                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>🎥 PLAYER_VIDEO_1</p>
+                  </div>
+                </div>
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Testimonio Jugador</p>
+              </Card>
+              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-1">
+                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
+                  <div className="text-center">
+                    <Trophy className="w-12 h-12 text-primary/40 mx-auto mb-2" />
+                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>📸 PLAYER_CASE_2</p>
+                  </div>
+                </div>
+                <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Nombre del jugador</h3>
+                <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>Club/Edad</p>
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Breve historia de su progreso.</p>
+              </Card>
+            </div>
+
+            {/* Caso Real 3 + Videos */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-1">
+                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
+                  <div className="text-center">
+                    <Trophy className="w-12 h-12 text-primary/40 mx-auto mb-2" />
+                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>📸 PLAYER_CASE_3</p>
+                  </div>
+                </div>
+                <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Nombre del jugador</h3>
+                <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>Club/Edad</p>
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Breve historia de su progreso.</p>
+              </Card>
+              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-1">
+                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
+                  <div className="text-center">
+                    <Play className="w-12 h-12 text-primary/40 mx-auto mb-2" />
+                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>🎥 PARENT_VIDEO_2</p>
+                  </div>
+                </div>
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Testimonio Padre</p>
+              </Card>
+              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-1">
+                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
+                  <div className="text-center">
+                    <Play className="w-12 h-12 text-primary/40 mx-auto mb-2" />
+                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>🎥 PLAYER_VIDEO_2</p>
+                  </div>
+                </div>
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Testimonio Jugador</p>
+              </Card>
+            </div>
           </div>
         </div>
       </section>
