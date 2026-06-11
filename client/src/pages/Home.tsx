@@ -132,7 +132,7 @@ export default function Home() {
       <section className="py-12 md:py-16 bg-primary/5">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            La persona que estará detrás del desarrollo de tu hijo o hija este verano.
+            La persona que acompañará a tu hijo o hija este verano.
           </h2>
 
           <p className="text-xl text-primary text-center mb-8" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
@@ -204,13 +204,13 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 3.5: SECCIÓN DE EMPATÍA */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-white">
+      <section className="py-16 md:py-20 bg-gradient-to-b from-accent/5 to-transparent border-t-2 border-accent/20">
         <div className="container max-w-3xl">
-          <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+          <h2 className="text-4xl md:text-5xl text-primary mb-16 text-center leading-tight" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
             Quizás te has hecho alguna de estas preguntas
           </h2>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
             {[
               '¿Está mejorando realmente?',
               '¿Necesita trabajar algo concreto?',
@@ -218,20 +218,20 @@ export default function Home() {
               '¿Está aprovechando todo su potencial?',
               '¿Cómo puedo ayudarle a seguir creciendo?',
             ].map((pregunta, idx) => (
-              <div key={idx} className="flex items-start gap-3">
-                <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
-                <p className="text-base text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+              <div key={idx} className="flex items-start gap-4 p-4 rounded-lg bg-white border-2 border-accent/20 hover:border-accent/40 transition-colors duration-300">
+                <Heart className="w-6 h-6 flex-shrink-0 mt-1 text-accent" />
+                <p className="text-base text-muted-foreground font-medium" style={{ fontFamily: "Inter, sans-serif" }}>
                   {pregunta}
                 </p>
               </div>
             ))}
           </div>
 
-          <div className="bg-accent/10 rounded-xl p-8 text-center space-y-4">
-            <p className="text-lg text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+          <div className="bg-gradient-to-br from-accent/15 to-accent/5 rounded-2xl p-10 md:p-12 text-center space-y-6 border-2 border-accent/30 shadow-lg">
+            <p className="text-xl text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
               Si alguna vez te has planteado alguna de estas preguntas, no eres el único.
             </p>
-            <p className="text-lg text-primary font-semibold" style={{ fontFamily: "Inter, sans-serif" }}>
+            <p className="text-2xl text-primary font-bold" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
               Cada verano hablamos con muchas familias que sienten exactamente lo mismo.
             </p>
           </div>
