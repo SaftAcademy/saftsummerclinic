@@ -83,12 +83,11 @@ export default function Home() {
           </p>
 
           {/* Slot Visual: Foto Panorámica Grande */}
-          <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-xl h-96 md:h-[500px] flex items-center justify-center border-2 border-dashed border-primary/20 w-full">
-            <div className="text-center">
-              <Users className="w-20 h-20 text-primary/40 mx-auto mb-4" />
-              <p className="text-muted-foreground text-lg" style={{ fontFamily: "Inter, sans-serif" }}>📸 GROUP_PHOTO_MAIN</p>
-            </div>
-          </div>
+          <img
+            src="/manus-storage/GROUP_PHOTO_MAIN_optimized_95954fe4.jpg"
+            alt="Más de 1.000 jugadores y jugadoras han pasado por SAFT desde 2019"
+            className="rounded-xl w-full h-96 md:h-[500px] object-cover shadow-lg"
+          />
         </div>
       </section>
 
