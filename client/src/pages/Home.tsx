@@ -194,15 +194,83 @@ export default function Home() {
       </section>
 
       {/* ============================================================ */}
-      {/* BLOQUE 4: QUÉ TRABAJAMOS */}
+      {/* BLOQUE 3.5: ¿POR QUÉ EL VERANO ES DIFERENTE? */}
       {/* ============================================================ */}
       <section className="py-12 md:py-16 bg-white">
-        <div className="container">
-          <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            Qué trabajamos
+        <div className="container max-w-3xl">
+          <h2 className="text-3xl md:text-4xl text-primary mb-8 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+            ¿Por qué el verano es diferente?
           </h2>
 
-          {/* Grid de 4 Imágenes + Temáticas */}
+          <div className="space-y-6 text-center">
+            <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+              Durante la temporada los entrenadores tienen que gestionar grupos completos y competir cada fin de semana.
+            </p>
+
+            <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+              El verano ofrece algo diferente.
+            </p>
+
+            <div className="space-y-4 py-6">
+              <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más tiempo.</p>
+              <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más atención.</p>
+              <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad para corregir detalles.</p>
+            </div>
+
+            <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+              Durante el año suelen pasar desapercibidos. Aquí no.
+            </p>
+
+            <div className="bg-accent/10 rounded-xl p-8 my-8">
+              <p className="text-xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+                No se trata de entrenar más.
+              </p>
+              <p className="text-xl text-primary mt-4" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+                Se trata de aprovechar el verano de forma inteligente.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ============================================================ */}
+      {/* BLOQUE 4: QUÉ TRABAJAMOS */}
+      {/* ============================================================ */}
+      <section className="py-12 md:py-16 bg-primary/5">
+        <div className="container">
+          <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+            Lo que trabajamos durante el Summer Clinic
+          </h2>
+
+          <p className="text-lg text-muted-foreground text-center max-w-2xl mx-auto mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
+            Cada sesión está diseñada para ayudar a tu hijo o hija a mejorar en aspectos específicos de su juego.
+          </p>
+
+          {/* Grid de Conceptos Específicos */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-12">
+            {[
+              { icon: Target, title: 'Detectar puntos de mejora específicos', desc: 'Identificamos exactamente qué necesita mejorar cada jugador' },
+              { icon: CheckCircle2, title: 'Corregir errores que pasan desapercibidos', desc: 'Detalles técnicos y tácticos que durante la temporada suelen ignorarse' },
+              { icon: Heart, title: 'Mejorar la confianza dentro del campo', desc: 'Trabajamos para que el jugador se sienta más seguro' },
+              { icon: Zap, title: 'Desarrollar mejores decisiones de juego', desc: 'Entrenar la capacidad de tomar decisiones correctas en tiempo real' },
+            ].map((item, idx) => (
+              <Card key={idx} className="p-6 border-2 border-border hover:border-accent transition-colors duration-300">
+                <div className="flex items-start gap-4">
+                  <item.icon className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
+                  <div>
+                    <h3 className="text-base text-primary mb-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
+                      {item.title}
+                    </h3>
+                    <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+                      {item.desc}
+                    </p>
+                  </div>
+                </div>
+              </Card>
+            ))}
+          </div>
+
+          {/* Grid de 4 Imágenes */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {[
               { title: 'Técnica', slot: 'TRAINING_IMAGE_1' },
@@ -296,6 +364,40 @@ export default function Home() {
             <p className="text-base text-muted-foreground text-center mb-4" style={{ fontFamily: "Inter, sans-serif" }}>
               Posibilidad de valoración para <span className="text-primary font-semibold">SAFT Elite Management</span>
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ============================================================ */}
+      {/* BLOQUE 6.5: EL SUMMER CLINIC ES SOLO EL COMIENZO */}
+      {/* ============================================================ */}
+      <section className="py-12 md:py-16 bg-white">
+        <div className="container max-w-3xl">
+          <h2 className="text-3xl md:text-4xl text-primary mb-8 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+            El Summer Clinic es solo el comienzo
+          </h2>
+
+          <div className="space-y-6 text-center">
+            <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+              Algunos jugadores entrenan con nosotros únicamente durante el verano.
+            </p>
+
+            <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+              Otros continúan posteriormente en <span className="text-primary font-semibold">SAFT Academy</span>.
+            </p>
+
+            <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+              Y algunos pueden llegar a ser valorados para <span className="text-primary font-semibold">SAFT Elite Management</span>.
+            </p>
+
+            <div className="bg-accent/10 rounded-xl p-8 my-8">
+              <p className="text-xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+                Cada jugador tiene un camino diferente.
+              </p>
+              <p className="text-xl text-primary mt-4" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+                Nuestro trabajo es ayudarle a encontrar el suyo.
+              </p>
+            </div>
           </div>
         </div>
       </section>
