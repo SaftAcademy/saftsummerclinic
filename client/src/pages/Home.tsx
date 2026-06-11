@@ -472,7 +472,7 @@ export default function Home() {
       </section>
 
       {/* ============================================================ */}
-      {/* BLOQUE 9: HISTORIAS REALES */}
+      {/* BLOQUE 9: HISTORIAS REALES - REDUCIDO */}
       {/* ============================================================ */}
       <section className="py-12 md:py-16 bg-white">
         <div className="container">
@@ -532,76 +532,6 @@ export default function Home() {
                 <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Breve historia de su progreso.</p>
               </Card>
             </div>
-
-            {/* Caso Real 3 + Videos */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
-              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-1">
-                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
-                  <div className="text-center">
-                    <Trophy className="w-12 h-12 text-primary/40 mx-auto mb-2" />
-                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>📸 PLAYER_CASE_3</p>
-                  </div>
-                </div>
-                <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Nombre del jugador</h3>
-                <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>Club/Edad</p>
-                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Breve historia de su progreso.</p>
-              </Card>
-              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-1">
-                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
-                  <div className="text-center">
-                    <Play className="w-12 h-12 text-primary/40 mx-auto mb-2" />
-                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>🎥 PARENT_VIDEO_2</p>
-                  </div>
-                </div>
-                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Testimonio Padre</p>
-              </Card>
-              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-1">
-                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
-                  <div className="text-center">
-                    <Play className="w-12 h-12 text-primary/40 mx-auto mb-2" />
-                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>🎥 PLAYER_VIDEO_2</p>
-                  </div>
-                </div>
-                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Testimonio Jugador</p>
-              </Card>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ============================================================ */}
-      {/* BLOQUE 9: TESTIMONIOS EN VÍDEO */}
-      {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-primary/5">
-        <div className="container">
-          <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            Lo que dicen las familias
-          </h2>
-
-          <p className="text-lg text-muted-foreground text-center max-w-2xl mx-auto mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
-            Testimonios reales de padres y jugadores.
-          </p>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              { label: 'Testimonio Padre', slot: 'PARENT_VIDEO_1', type: '👨‍👩‍👧' },
-              { label: 'Testimonio Padre', slot: 'PARENT_VIDEO_2', type: '👨‍👩‍👧' },
-              { label: 'Testimonio Jugador', slot: 'PLAYER_VIDEO_1', type: '⚽' },
-              { label: 'Testimonio Jugador', slot: 'PLAYER_VIDEO_2', type: '⚽' },
-            ].map((item, idx) => (
-              <Card key={idx} className="p-4 border-2 border-border hover:border-accent transition-colors duration-300 overflow-hidden">
-                {/* Slot para Vídeo */}
-                <div className="bg-gradient-to-br from-primary/20 to-accent/20 rounded-lg h-56 flex items-center justify-center border-2 border-dashed border-primary/30 mb-4 cursor-pointer hover:from-primary/30 hover:to-accent/30 transition-all">
-                  <Play className="w-12 h-12 text-primary/60" />
-                </div>
-                <p className="text-xs text-accent mb-1 uppercase" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
-                  {item.type} {item.label}
-                </p>
-                <p className="text-xs text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                  {item.slot}
-                </p>
-              </Card>
-            ))}
           </div>
         </div>
       </section>
