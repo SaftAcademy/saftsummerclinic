@@ -43,48 +43,46 @@
 }
 
 :root {
-  /* SAFT Academy - Minimalismo Deportivo Profesional */
-  --primary: #1a3a52;
+  /* SAFT Academy - Paleta Corporativa */
+  --primary: #131B2B;
   --primary-foreground: #ffffff;
-  --accent: #ff6b35;
+  --accent: #E17100;
   --accent-foreground: #ffffff;
-  --sidebar-primary: #1a3a52;
+  --secondary: #C79E41;
+  --secondary-foreground: #101828;
+  --sidebar-primary: #131B2B;
   --sidebar-primary-foreground: #ffffff;
-  --chart-1: #ff6b35;
-  --chart-2: #1a3a52;
-  --chart-3: #2d2d2d;
+  --chart-1: #E17100;
+  --chart-2: #C79E41;
+  --chart-3: #131B2B;
   --chart-4: #f5f5f5;
   --chart-5: #e8e8e8;
   --radius: 0.5rem;
   --background: #ffffff;
-  --foreground: #2d2d2d;
+  --foreground: #101828;
   --card: #ffffff;
-  --card-foreground: #2d2d2d;
+  --card-foreground: #101828;
   --popover: #ffffff;
-  --popover-foreground: #2d2d2d;
-  --secondary: #f5f5f5;
-  --secondary-foreground: #2d2d2d;
+  --popover-foreground: #101828;
   --muted: #e8e8e8;
   --muted-foreground: #666666;
-  --accent: #ff6b35;
-  --accent-foreground: #ffffff;
   --destructive: #dc2626;
   --destructive-foreground: #ffffff;
   --border: #e8e8e8;
   --input: #f5f5f5;
-  --ring: #1a3a52;
+  --ring: #E17100;
   --sidebar: #ffffff;
-  --sidebar-foreground: #2d2d2d;
-  --sidebar-accent: #f5f5f5;
-  --sidebar-accent-foreground: #1a3a52;
+  --sidebar-foreground: #101828;
+  --sidebar-accent: #C79E41;
+  --sidebar-accent-foreground: #101828;
   --sidebar-border: #e8e8e8;
   --sidebar-ring: #1a3a52;
 }
 
 .dark {
-  --primary: #1a3a52;
+  --primary: #131B2B;
   --primary-foreground: #ffffff;
-  --sidebar-primary: #1a3a52;
+  --sidebar-primary: #131B2B;
   --sidebar-primary-foreground: #ffffff;
   --background: #0a0a0a;
   --foreground: #ffffff;
@@ -92,28 +90,28 @@
   --card-foreground: #ffffff;
   --popover: #1a1a1a;
   --popover-foreground: #ffffff;
-  --secondary: #2d2d2d;
-  --secondary-foreground: #e8e8e8;
+  --secondary: #C79E41;
+  --secondary-foreground: #101828;
   --muted: #404040;
   --muted-foreground: #a0a0a0;
-  --accent: #ff6b35;
+  --accent: #E17100;
   --accent-foreground: #ffffff;
   --destructive: #ff4444;
   --destructive-foreground: #ffffff;
   --border: #2d2d2d;
   --input: #2d2d2d;
-  --ring: #ff6b35;
-  --chart-1: #ff6b35;
-  --chart-2: #1a3a52;
+  --ring: #E17100;
+  --chart-1: #E17100;
+  --chart-2: #C79E41;
   --chart-3: #ffffff;
   --chart-4: #2d2d2d;
   --chart-5: #404040;
   --sidebar: #1a1a1a;
   --sidebar-foreground: #ffffff;
-  --sidebar-accent: #2d2d2d;
-  --sidebar-accent-foreground: #ff6b35;
+  --sidebar-accent: #C79E41;
+  --sidebar-accent-foreground: #101828;
   --sidebar-border: #2d2d2d;
-  --sidebar-ring: #ff6b35;
+  --sidebar-ring: #E17100;
 }
 
 @layer base {
@@ -210,6 +208,18 @@
     @apply bg-accent text-accent-foreground px-6 py-3 rounded-lg text-base transition-all duration-150 hover:scale-105 active:scale-95;
     font-family: 'Poppins', sans-serif;
     font-weight: 600;
+  }
+
+  .btn-gold {
+    @apply px-6 py-3 rounded-lg text-base transition-all duration-150 hover:scale-105 active:scale-95;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    background-color: #C79E41;
+    color: #101828;
+  }
+
+  .btn-gold:hover {
+    background-color: #B88A35;
   }
 
   .btn-outline {
