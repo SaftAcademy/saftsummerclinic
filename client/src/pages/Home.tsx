@@ -97,7 +97,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 3: AUTORIDAD — MARC UCEDA */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-primary/5">
+      <section className="py-12 md:py-16 bg-gray-50">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             La persona que acompañará a tu hijo o hija este verano.
@@ -162,7 +162,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 3.5: SECCIÓN DE EMPATÍA */}
       {/* ============================================================ */}
-      <section className="py-16 md:py-20 bg-gradient-to-b from-accent/5 to-transparent border-t-2 border-accent/20">
+      <section className="py-16 md:py-20 bg-white border-t-2 border-gray-200">
         <div className="container max-w-3xl">
           <h2 className="text-4xl md:text-5xl text-primary mb-16 text-center leading-tight" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
             Quizás te has hecho alguna de estas preguntas
@@ -199,7 +199,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 3.6: ¿POR QUÉ EL VERANO ES DIFERENTE? */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-white">
+      <section className="py-12 md:py-16 bg-gray-50">
         <div className="container max-w-3xl">
           <h2 className="text-3xl md:text-4xl text-primary mb-8 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             ¿Por qué el verano es diferente?
@@ -218,7 +218,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 4: QUÉ TRABAJAMOS */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-primary/5">
+      <section className="py-12 md:py-16 bg-white">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             Lo que trabajamos durante el Summer Clinic
@@ -287,7 +287,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 5: ¿PARA QUIÉN ES? */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-primary/5">
+      <section className="py-12 md:py-16 bg-gray-50">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             ¿Para quién es el SAFT Summer Clinic?
@@ -319,9 +319,9 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 6: ¿QUÉ INCLUYE? */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-white">
+      <section className="py-12 md:py-16 bg-primary text-white">
         <div className="container">
-          <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+          <h2 className="text-3xl md:text-4xl text-white mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             ¿Qué incluye el SAFT Summer Clinic?
           </h2>
 
@@ -365,7 +365,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 7: ¿CÓMO FUNCIONA? */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-primary/5">
+      <section className="py-12 md:py-16 bg-white">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             ¿Cómo funciona?
@@ -412,7 +412,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 9: HISTORIAS REALES - REDUCIDO */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-white">
+      <section className="py-12 md:py-16 bg-gray-50">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             Historias reales
@@ -477,7 +477,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 10: FAQ */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-white">
+      <section className="py-12 md:py-16 bg-gray-50">
         <div className="container max-w-3xl">
           <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             Preguntas frecuentes
