@@ -121,7 +121,7 @@ export default function Home() {
               {/* Foto Entrenando */}
               <div className="rounded-xl h-64 overflow-hidden">
                 <img
-                  src="/manus-storage/MARC_COACHING_PLAYERS_optimized_3e8b0cc4.jpg"
+                  src="/manus-storage/MARC_COACHING_PLAYERS_800_optimized_9be57cd8.jpg"
                   alt="Marc Uceda coaching jugadores"
                   className="w-full h-full object-cover"
                 />
