@@ -119,11 +119,12 @@ export default function Home() {
               />
 
               {/* Foto Entrenando */}
-              <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-xl h-64 flex items-center justify-center border-2 border-dashed border-primary/20">
-                <div className="text-center">
-                  <Trophy className="w-16 h-16 text-primary/40 mx-auto mb-4" />
-                  <p className="text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>📸 MARC_COACHING_PLAYERS</p>
-                </div>
+              <div className="rounded-xl h-64 overflow-hidden">
+                <img
+                  src="/manus-storage/MARC_COACHING_PLAYERS_optimized_3e8b0cc4.jpg"
+                  alt="Marc Uceda coaching jugadores"
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
 
