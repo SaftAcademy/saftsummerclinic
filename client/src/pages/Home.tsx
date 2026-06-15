@@ -36,7 +36,7 @@ export default function Home() {
             {/* Contenido Izquierda */}
             <div className="space-y-6">
               <h1 className="text-4xl md:text-5xl lg:text-6xl leading-tight" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 800 }}>
-                Lo que haga tu hijo o hija este verano puede marcar cómo empieza la próxima temporada.
+                Lo que haga tu hijo o hija este verano marcará la diferencia en septiembre.
               </h1>
 
               <p className="text-lg md:text-xl leading-relaxed text-primary-foreground/90" style={{ fontFamily: 'Inter, sans-serif' }}>
@@ -61,7 +61,10 @@ export default function Home() {
             </div>
 
             {/* Formulario Derecha - INMEDIATO */}
-            <div id="formulario-hero" className="bg-white text-foreground rounded-xl p-6 md:p-8 shadow-xl h-fit">
+            <div id="formulario-hero" className="bg-card text-card-foreground rounded-xl p-6 md:p-8 shadow-xl h-fit border-2 border-secondary">
+              <div className="mb-4 pb-4 border-b-2 border-secondary">
+                <h2 className="text-sm font-bold text-secondary" style={{ fontFamily: 'Poppins, sans-serif' }}>✨ PLAZAS LIMITADAS</h2>
+              </div>
               <h2 className="text-2xl mb-6" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 700 }}>Solicita información</h2>
               <FormularioLead variant="hero" />
             </div>

@@ -44,17 +44,17 @@
 
 :root {
   /* SAFT Academy - Paleta Corporativa */
-  --primary: #131B2B;
+  --primary: #101828;
   --primary-foreground: #ffffff;
   --accent: #E17100;
   --accent-foreground: #ffffff;
   --secondary: #C79E41;
   --secondary-foreground: #101828;
-  --sidebar-primary: #131B2B;
+  --sidebar-primary: #101828;
   --sidebar-primary-foreground: #ffffff;
   --chart-1: #E17100;
   --chart-2: #C79E41;
-  --chart-3: #131B2B;
+  --chart-3: #101828;
   --chart-4: #f5f5f5;
   --chart-5: #e8e8e8;
   --radius: 0.5rem;
@@ -80,9 +80,9 @@
 }
 
 .dark {
-  --primary: #131B2B;
+  --primary: #101828;
   --primary-foreground: #ffffff;
-  --sidebar-primary: #131B2B;
+  --sidebar-primary: #101828;
   --sidebar-primary-foreground: #ffffff;
   --background: #0a0a0a;
   --foreground: #ffffff;
@@ -216,10 +216,12 @@
     font-weight: 600;
     background-color: #C79E41;
     color: #101828;
+    box-shadow: 0 4px 12px rgba(199, 158, 65, 0.4);
   }
 
   .btn-gold:hover {
-    background-color: #B88A35;
+    background-color: #D4A852;
+    box-shadow: 0 6px 16px rgba(199, 158, 65, 0.6);
   }
 
   .btn-outline {
