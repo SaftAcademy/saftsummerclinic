@@ -48,7 +48,7 @@ export default function BotónCTASticky({ formularioId }: BotónCTAStickyProps) 
         </div>
         <Button
           onClick={handleClick}
-          className="bg-accent text-accent-foreground hover:scale-105 active:scale-95 transition-transform duration-150 whitespace-nowrap flex items-center gap-2"
+          className="btn-gold hover:scale-105 active:scale-95 transition-transform duration-150 whitespace-nowrap flex items-center gap-2"
           style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 600 }}
         >
           QUIERO INFORMACIÓN

@@ -190,7 +190,7 @@ export default function FormularioLead({ variant = 'hero' }: FormularioLeadProps
       <Button
         type="submit"
         disabled={createLeadMutation.isPending}
-        className="w-full btn-accent py-3 text-base"
+        className="w-full btn-gold py-3 text-base"
         style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 600 }}
       >
         {createLeadMutation.isPending ? 'Enviando...' : 'QUIERO RECIBIR INFORMACIÓN'}
