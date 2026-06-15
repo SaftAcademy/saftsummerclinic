@@ -111,9 +111,9 @@ export default function Home() {
             Ex futbolista profesional internacional y entrenador UEFA PRO.
           </p>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center mb-12">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center mb-12">
             {/* Slots Visuales */}
-            <div className="space-y-4">
+            <div className="space-y-6">
               {/* Foto Profesional */}
               <img
                 src="/manus-storage/MARC_PLAYING_PROFESSIONAL_optimized_680902ed.jpg"
@@ -132,11 +132,9 @@ export default function Home() {
             </div>
 
             {/* Contenido - SIMPLIFICADO */}
-            <div className="space-y-6">
-
-
+            <div className="space-y-8">
               {/* Badges - PROTAGONISMO VISUAL */}
-              <div className="space-y-3 pt-4">
+              <div className="space-y-4 pt-6">
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
                   <span className="text-base text-muted-foreground font-semibold" style={{ fontFamily: "Inter, sans-serif" }}>Ex futbolista profesional internacional</span>
@@ -162,7 +160,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 3.5: SECCIÓN DE EMPATÍA */}
       {/* ============================================================ */}
-      <section className="py-16 md:py-20 bg-white border-t-2 border-gray-200">
+      <section className="py-16 md:py-20 bg-gray-50">
         <div className="container max-w-3xl">
           <h2 className="text-4xl md:text-5xl text-primary mb-16 text-center leading-tight" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
             Quizás te has hecho alguna de estas preguntas
@@ -176,7 +174,7 @@ export default function Home() {
               '¿Está aprovechando todo su potencial?',
               '¿Cómo puedo ayudarle a seguir creciendo?',
             ].map((pregunta, idx) => (
-              <div key={idx} className="flex items-start gap-4 p-4 rounded-lg bg-white border-2 border-accent/20 hover:border-accent/40 transition-colors duration-300">
+              <div key={idx} className="flex items-start gap-4 p-4 rounded-lg bg-white border-2 border-accent hover:shadow-md transition-all duration-300">
                 <Heart className="w-6 h-6 flex-shrink-0 mt-1 text-accent" />
                 <p className="text-base text-muted-foreground font-medium" style={{ fontFamily: "Inter, sans-serif" }}>
                   {pregunta}
@@ -185,7 +183,7 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="bg-gradient-to-br from-accent/15 to-accent/5 rounded-2xl p-10 md:p-12 text-center space-y-6 border-2 border-accent/30 shadow-lg">
+          <div className="bg-white rounded-2xl p-10 md:p-12 text-center space-y-6 border-l-4 border-secondary shadow-md">
             <p className="text-xl text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
               Si alguna vez te has planteado alguna de estas preguntas, no eres el único.
             </p>
@@ -199,17 +197,26 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 3.6: ¿POR QUÉ EL VERANO ES DIFERENTE? */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-gray-50">
+      <section className="py-12 md:py-16 bg-white">
         <div className="container max-w-3xl">
-          <h2 className="text-3xl md:text-4xl text-primary mb-8 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+          <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             ¿Por qué el verano es diferente?
           </h2>
 
-          <div className="space-y-6 text-center">
-            <div className="space-y-4 py-6">
-              <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más tiempo.</p>
-              <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de observación.</p>
-              <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de corrección.</p>
+          <div className="space-y-8 text-center">
+            <div className="space-y-6 py-8">
+              <div className="flex items-center justify-center gap-4">
+                <div className="w-10 h-10 rounded-full bg-accent text-white flex items-center justify-center font-bold text-sm" style={{ fontFamily: "Poppins, sans-serif" }}>1</div>
+                <p className="text-2xl text-primary text-left" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más tiempo.</p>
+              </div>
+              <div className="flex items-center justify-center gap-4">
+                <div className="w-10 h-10 rounded-full bg-accent text-white flex items-center justify-center font-bold text-sm" style={{ fontFamily: "Poppins, sans-serif" }}>2</div>
+                <p className="text-2xl text-primary text-left" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de observación.</p>
+              </div>
+              <div className="flex items-center justify-center gap-4">
+                <div className="w-10 h-10 rounded-full bg-accent text-white flex items-center justify-center font-bold text-sm" style={{ fontFamily: "Poppins, sans-serif" }}>3</div>
+                <p className="text-2xl text-primary text-left" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de corrección.</p>
+              </div>
             </div>
           </div>
         </div>
@@ -218,7 +225,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 4: QUÉ TRABAJAMOS */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-white">
+      <section className="py-12 md:py-16 bg-gray-50">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             Lo que trabajamos durante el Summer Clinic
@@ -236,7 +243,7 @@ export default function Home() {
               { icon: Heart, title: 'Mejorar confianza', desc: 'Construimos seguridad a través del trabajo.' },
               { icon: Zap, title: 'Mejorar toma de decisiones', desc: 'Lectura rápida y comprensión del juego.' },
             ].map((item, idx) => (
-              <Card key={idx} className="p-6 border-2 border-border hover:border-accent transition-colors duration-300">
+              <Card key={idx} className="p-6 border-2 border-gray-200 bg-white hover:border-accent hover:shadow-md transition-all duration-300">
                 <div className="flex items-start gap-4">
                   <item.icon className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
                   <div>
@@ -287,7 +294,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 5: ¿PARA QUIÉN ES? */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-gray-50">
+      <section className="py-12 md:py-16 bg-white">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             ¿Para quién es el SAFT Summer Clinic?
@@ -304,7 +311,7 @@ export default function Home() {
               'Crees que hay aspectos de su juego que podrían mejorar con más atención.',
               'Quieres que llegue a septiembre con más confianza y mejor preparado.',
             ].map((item, idx) => (
-              <div key={idx} className="flex items-start gap-4 p-4 rounded-lg bg-accent/5 border border-accent/20">
+              <div key={idx} className="flex items-start gap-4 p-4 rounded-lg bg-gray-50 border-l-4 border-accent hover:shadow-md transition-all duration-300">
                 <CheckCircle2 className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
                 <p className="text-base text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
                   ✔ {item}
@@ -340,10 +347,10 @@ export default function Home() {
               'Entrenadores UEFA',
               'Posibilidad de acceso a SAFT Academy',
             ].map((item, idx) => (
-              <Card key={idx} className="p-6 border-2 border-border hover:border-accent transition-colors duration-300">
+              <Card key={idx} className="p-6 border-2 border-white/20 bg-white/5 hover:border-secondary hover:bg-white/10 transition-all duration-300">
                 <div className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
-                  <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+                  <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-secondary" />
+                  <p className="text-sm text-white" style={{ fontFamily: "Inter, sans-serif" }}>
                     {item}
                   </p>
                 </div>
@@ -352,9 +359,9 @@ export default function Home() {
           </div>
 
           {/* Acceso Futuro */}
-          <div className="bg-primary/5 rounded-xl p-8 max-w-2xl mx-auto mt-12">
-            <p className="text-base text-muted-foreground text-center mb-4" style={{ fontFamily: "Inter, sans-serif" }}>
-              Posibilidad de valoración para <span className="text-primary font-semibold">SAFT Elite Management</span>
+          <div className="bg-white/10 rounded-xl p-8 max-w-2xl mx-auto mt-12 border border-secondary/30">
+            <p className="text-base text-white text-center mb-4" style={{ fontFamily: "Inter, sans-serif" }}>
+              Posibilidad de valoración para <span className="text-secondary font-semibold">SAFT Elite Management</span>
             </p>
           </div>
         </div>
@@ -365,7 +372,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 7: ¿CÓMO FUNCIONA? */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-white">
+      <section className="py-12 md:py-16 bg-gray-50">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             ¿Cómo funciona?
@@ -379,7 +386,7 @@ export default function Home() {
               { paso: '4', titulo: 'Empieza a entrenar', desc: 'Disfruta del verano' },
             ].map((item, idx) => (
               <div key={idx} className="relative">
-                <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 h-full">
+                <Card className="p-6 border-2 border-gray-200 bg-white hover:border-accent hover:shadow-md transition-all duration-300 h-full">
                   <div className="text-center space-y-4">
                     <div className="w-12 h-12 bg-accent text-accent-foreground rounded-full flex items-center justify-center mx-auto text-xl font-bold" style={{ fontFamily: "Poppins, sans-serif" }}>
                       {item.paso}
@@ -412,7 +419,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 9: HISTORIAS REALES - REDUCIDO */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-gray-50">
+      <section className="py-12 md:py-16 bg-white">
         <div className="container">
           <h2 className="text-3xl md:text-4xl text-primary mb-4 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             Historias reales
@@ -425,7 +432,7 @@ export default function Home() {
           <div className="space-y-12">
             {/* Caso Real 1 + Video Padre */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
-              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-1">
+              <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-1">
                 <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
                   <div className="text-center">
                     <Trophy className="w-12 h-12 text-primary/40 mx-auto mb-2" />
@@ -436,11 +443,11 @@ export default function Home() {
                 <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>Club/Edad</p>
                 <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Breve historia de su progreso.</p>
               </Card>
-              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-2">
-                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
+              <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-2">
+                <div className="bg-gray-50 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-accent/30 mb-4">
                   <div className="text-center">
-                    <Play className="w-12 h-12 text-primary/40 mx-auto mb-2" />
-                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>🎥 PARENT_VIDEO_1</p>
+                    <Play className="w-12 h-12 text-accent mx-auto mb-2" />
+                    <p className="text-accent text-sm" style={{ fontFamily: "Inter, sans-serif" }}>🎥 PARENT_VIDEO_1</p>
                   </div>
                 </div>
                 <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Testimonio Padre</p>
@@ -449,20 +456,20 @@ export default function Home() {
 
             {/* Video Jugador + Caso Real 2 */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
-              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-2">
-                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
+              <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-2">
+                <div className="bg-gray-50 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-accent/30 mb-4">
                   <div className="text-center">
-                    <Play className="w-12 h-12 text-primary/40 mx-auto mb-2" />
-                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>🎥 PLAYER_VIDEO_1</p>
+                    <Play className="w-12 h-12 text-accent mx-auto mb-2" />
+                    <p className="text-accent text-sm" style={{ fontFamily: "Inter, sans-serif" }}>🎥 PLAYER_VIDEO_1</p>
                   </div>
                 </div>
                 <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Testimonio Jugador</p>
               </Card>
-              <Card className="p-6 border-2 border-border hover:border-accent transition-colors duration-300 md:col-span-1">
-                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
+              <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-1">
+                <div className="bg-gray-50 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-accent/30 mb-4">
                   <div className="text-center">
-                    <Trophy className="w-12 h-12 text-primary/40 mx-auto mb-2" />
-                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>📸 PLAYER_CASE_2</p>
+                    <Trophy className="w-12 h-12 text-accent mx-auto mb-2" />
+                    <p className="text-accent text-sm" style={{ fontFamily: "Inter, sans-serif" }}>📸 PLAYER_CASE_2</p>
                   </div>
                 </div>
                 <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Nombre del jugador</h3>
@@ -477,7 +484,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 10: FAQ */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-gray-50">
+      <section className="py-12 md:py-16 bg-white">
         <div className="container max-w-3xl">
           <h2 className="text-3xl md:text-4xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
             Preguntas frecuentes
@@ -505,7 +512,7 @@ export default function Home() {
               Déjanos tus datos y te llamaremos personalmente.
             </p>
 
-            <div id="formulario-cierre" className="bg-white text-foreground rounded-xl p-6 md:p-8">
+            <div id="formulario-cierre" className="bg-white text-foreground rounded-xl p-6 md:p-8 border-t-4 border-secondary shadow-lg">
               <FormularioLead variant="cierre" />
             </div>
           </div>
@@ -513,7 +520,7 @@ export default function Home() {
       </section>
 
       {/* Footer Mínimo */}
-      <footer className="bg-primary/10 py-6 text-center text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>
+      <footer className="bg-primary py-6 text-center text-white text-sm" style={{ fontFamily: "Inter, sans-serif" }}>
         <div className="container">
           <p>© 2026 SAFT Academy. Todos los derechos reservados.</p>
         </div>
