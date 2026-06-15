@@ -133,13 +133,7 @@ export default function Home() {
 
             {/* Contenido - SIMPLIFICADO */}
             <div className="space-y-6">
-              <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                Marc Uceda conoce las exigencias del fútbol porque las ha vivido desde dentro.
-              </p>
 
-              <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                Tras desarrollar parte de su carrera como futbolista profesional a nivel internacional, hoy ayuda a jóvenes jugadores y jugadoras a seguir creciendo dentro y fuera del campo.
-              </p>
 
               {/* Badges - PROTAGONISMO VISUAL */}
               <div className="space-y-3 pt-4">
@@ -212,31 +206,10 @@ export default function Home() {
           </h2>
 
           <div className="space-y-6 text-center">
-            <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-              Durante la temporada los entrenadores tienen que gestionar grupos completos y competir cada fin de semana.
-            </p>
-
-            <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-              El verano ofrece algo diferente.
-            </p>
-
             <div className="space-y-4 py-6">
               <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más tiempo.</p>
-              <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad para detectar lo que realmente necesita cada jugador o jugadora.</p>
-              <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad para corregir detalles.</p>
-            </div>
-
-            <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-              Durante el año suelen pasar desapercibidos. Aquí no.
-            </p>
-
-            <div className="bg-accent/10 rounded-xl p-8 my-8">
-              <p className="text-xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-                No se trata de entrenar más.
-              </p>
-              <p className="text-xl text-primary mt-4" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-                Se trata de aprovechar el verano de forma inteligente.
-              </p>
+              <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de observación.</p>
+              <p className="text-2xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de corrección.</p>
             </div>
           </div>
         </div>
@@ -258,10 +231,10 @@ export default function Home() {
           {/* Grid de Conceptos Específicos */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto mb-12">
             {[
-              { icon: Target, title: 'Detectar aquello que está frenando su progresión', desc: 'Identificamos aspectos concretos que pueden estar limitando su desarrollo.' },
-              { icon: CheckCircle2, title: 'Corregir detalles que durante la temporada rara vez se trabajan', desc: 'Aprovechamos el verano para dedicar tiempo a aspectos que normalmente quedan en segundo plano.' },
-              { icon: Heart, title: 'Ayudarle a sentirse más seguro cuando compite', desc: 'La confianza no aparece sola. Se construye a través del trabajo y la comprensión del juego.' },
-              { icon: Zap, title: 'Tomar mejores decisiones cuando el partido exige pensar rápido', desc: 'Trabajamos situaciones reales para mejorar la lectura y comprensión del juego.' },
+              { icon: Target, title: 'Detectar bloqueos', desc: 'Identificamos qué frena su progreso.' },
+              { icon: CheckCircle2, title: 'Corregir detalles', desc: 'Trabajamos aspectos que quedan en segundo plano.' },
+              { icon: Heart, title: 'Mejorar confianza', desc: 'Construimos seguridad a través del trabajo.' },
+              { icon: Zap, title: 'Mejorar toma de decisiones', desc: 'Lectura rápida y comprensión del juego.' },
             ].map((item, idx) => (
               <Card key={idx} className="p-6 border-2 border-border hover:border-accent transition-colors duration-300">
                 <div className="flex items-start gap-4">
@@ -387,35 +360,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ============================================================ */}
-      {/* BLOQUE 6.5: ¿Y DESPUÉS DEL VERANO? */}
-      {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-white">
-        <div className="container max-w-3xl">
-          <h2 className="text-3xl md:text-4xl text-primary mb-8 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            ¿Y después del verano?
-          </h2>
 
-          <div className="space-y-6 text-center">
-            <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-              Algunos jugadores continúan entrenando con nosotros.
-            </p>
-
-            <p className="text-lg leading-relaxed text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-              Otros simplemente aprovechan el Summer Clinic para seguir creciendo durante las vacaciones.
-            </p>
-
-            <div className="bg-accent/10 rounded-xl p-8 my-8">
-              <p className="text-xl text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-                Cada jugador tiene un camino diferente.
-              </p>
-              <p className="text-xl text-primary mt-4" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-                Nuestro trabajo es ayudarle a encontrar el suyo.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* ============================================================ */}
       {/* BLOQUE 7: ¿CÓMO FUNCIONA? */}
@@ -462,24 +407,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ============================================================ */}
-      {/* BLOQUE 8: MICROBLOQUE - PORQUE CADA JUGADOR ES DIFERENTE */}
-      {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-white">
-        <div className="container max-w-3xl">
-          <h2 className="text-3xl md:text-4xl text-primary mb-8 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-            Porque cada jugador es diferente.
-          </h2>
 
-          <p className="text-lg leading-relaxed text-muted-foreground text-center" style={{ fontFamily: "Inter, sans-serif" }}>
-            No todos los futbolistas necesitan lo mismo.
-          </p>
-
-          <p className="text-lg leading-relaxed text-muted-foreground text-center mt-6" style={{ fontFamily: "Inter, sans-serif" }}>
-            Por eso intentamos entender primero al jugador y después adaptar el trabajo a aquello que realmente puede ayudarle a mejorar.
-          </p>
-        </div>
-      </section>
 
       {/* ============================================================ */}
       {/* BLOQUE 9: HISTORIAS REALES - REDUCIDO */}

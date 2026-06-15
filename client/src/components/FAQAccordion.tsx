@@ -12,11 +12,6 @@ const faqItems = [
     respuesta: 'Trabajamos con jugadores desde los 7 años. Cada grupo está organizado por edades y nivel de desarrollo para asegurar que cada jugador reciba el acompañamiento adecuado.',
   },
   {
-    id: 'grupos',
-    pregunta: '¿Hay grupos por edad y nivel?',
-    respuesta: 'Sí. Organizamos grupos reducidos por edad y nivel de juego. Esto nos permite ofrecer atención individualizada y correcciones específicas para cada jugador.',
-  },
-  {
     id: 'experiencia',
     pregunta: '¿Es necesario tener experiencia previa?',
     respuesta: 'No. Trabajamos con jugadores de todos los niveles. Lo importante es la actitud, la predisposición a aprender y el deseo de mejorar. Marc y su equipo adaptan el trabajo a cada jugador.',
@@ -45,16 +40,6 @@ const faqItems = [
     id: 'confianza',
     pregunta: '¿Qué pasa si mi hijo ha perdido confianza?',
     respuesta: 'La confianza es uno de nuestros pilares. Trabajamos en un entorno seguro donde el jugador recibe correcciones constructivas y reconocimiento de sus avances. Esto ayuda a recuperar la seguridad en sí mismo.',
-  },
-  {
-    id: 'necesita-mejorar',
-    pregunta: '¿Cómo sé qué necesita mejorar realmente?',
-    respuesta: 'Durante el Clínic hacemos una evaluación inicial de cada jugador. Marc y su equipo identifican los aspectos técnicos, tácticos y mentales a trabajar, y te lo comunicamos en detalle.',
-  },
-  {
-    id: 'destaca',
-    pregunta: '¿Qué ocurre si un jugador destaca especialmente?',
-    respuesta: 'Los jugadores con potencial pueden ser valorados para acceder a otros programas de desarrollo de SAFT Academy o a SAFT Elite Management. Pero esto se evalúa caso a caso sin promesas previas.',
   },
 ];
 
