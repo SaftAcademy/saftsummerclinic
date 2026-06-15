@@ -279,7 +279,7 @@ export default function Home() {
           {/* Grid de 4 Imágenes */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {[
-              { title: 'Técnica', image: '/manus-storage/TRAINING_IMAGE_1_opt_0dd77ee8.png' },
+              { title: 'Técnica', image: '/manus-storage/TRAINING_IMAGE_1_NEW_opt_7b5436cf.png' },
               { title: 'Toma de decisiones', slot: 'TRAINING_IMAGE_2' },
               { title: 'Confianza', slot: 'TRAINING_IMAGE_3' },
               { title: 'Preparación para septiembre', image: '/manus-storage/TRAINING_IMAGE_4_opt_3e64ca15.png' },
