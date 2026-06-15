@@ -35,12 +35,12 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             {/* Contenido Izquierda */}
             <div className="space-y-6">
-              <h1 className="text-4xl md:text-5xl lg:text-6xl leading-tight" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 800 }}>
-                Lo que haga tu hijo o hija este verano marcará la diferencia en septiembre.
+              <h1 className="text-5xl md:text-6xl lg:text-7xl leading-tight" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 800 }}>
+                LO QUE HAGA TU HIJO O HIJA ESTE <span className="text-accent">VERANO</span> <span className="text-accent">MARCARÁ</span> LA <span className="text-accent">DIFERENCIA</span> EN <span className="text-accent">SEPTIEMBRE</span>.
               </h1>
 
-              <p className="text-lg md:text-xl leading-relaxed text-primary-foreground/90" style={{ fontFamily: 'Inter, sans-serif' }}>
-                Entrenamientos específicos para jugadores y jugadoras que quieren aprovechar el verano para seguir mejorando y llegar mejor preparados a septiembre.
+              <p className="text-xl md:text-2xl leading-relaxed text-primary-foreground font-semibold" style={{ fontFamily: 'Inter, sans-serif' }}>
+                Entrenamientos específicos para jugadores y jugadoras que quieren aprovechar el <span className="text-accent">verano</span> para seguir <span className="text-accent">mejorando</span> y llegar mejor preparados a <span className="text-accent">septiembre</span>.
               </p>
 
               {/* Badges de Autoridad Rápida */}
@@ -62,8 +62,8 @@ export default function Home() {
 
             {/* Formulario Derecha - INMEDIATO */}
             <div id="formulario-hero" className="bg-card text-card-foreground rounded-xl p-6 md:p-8 shadow-xl h-fit border-2 border-secondary">
-              <div className="mb-4 pb-4 border-b-2 border-secondary">
-                <h2 className="text-sm font-bold text-secondary" style={{ fontFamily: 'Poppins, sans-serif' }}>✨ PLAZAS LIMITADAS</h2>
+              <div className="mb-4 pb-4 border-b-2 border-secondary bg-accent/10 p-3 rounded-lg animate-pulse">
+                <h2 className="text-base font-black text-accent" style={{ fontFamily: 'Poppins, sans-serif' }}>⏰ PLAZAS LIMITADAS - ¡ÚLTIMAS DISPONIBLES!</h2>
               </div>
               <h2 className="text-2xl mb-6" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 700 }}>Solicita información</h2>
               <FormularioLead variant="hero" />
@@ -168,16 +168,16 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
             {[
-              '¿Está mejorando realmente?',
-              '¿Necesita trabajar algo concreto?',
-              '¿Por qué entrena bien pero luego no consigue mostrarlo en los partidos?',
-              '¿Está aprovechando todo su potencial?',
-              '¿Cómo puedo ayudarle a seguir creciendo?',
-            ].map((pregunta, idx) => (
-              <div key={idx} className="flex items-start gap-4 p-4 rounded-lg bg-white border-2 border-accent hover:shadow-md transition-all duration-300">
-                <Heart className="w-6 h-6 flex-shrink-0 mt-1 text-accent" />
+              { pregunta: '¿Está mejorando realmente?', emoji: '📈' },
+              { pregunta: '¿Necesita trabajar algo concreto?', emoji: '🎯' },
+              { pregunta: '¿Por qué entrena bien pero luego no consigue mostrarlo en los partidos?', emoji: '⚽' },
+              { pregunta: '¿Está aprovechando todo su potencial?', emoji: '💪' },
+              { pregunta: '¿Cómo puedo ayudarle a seguir creciendo?', emoji: '🌱' },
+            ].map((item, idx) => (
+              <div key={idx} className="flex items-start gap-4 p-5 rounded-lg bg-white border-2 border-accent shadow-md hover:shadow-lg transition-all duration-300">
+                <span className="text-2xl flex-shrink-0 mt-1">{item.emoji}</span>
                 <p className="text-base text-muted-foreground font-medium" style={{ fontFamily: "Inter, sans-serif" }}>
-                  {pregunta}
+                  {item.pregunta}
                 </p>
               </div>
             ))}
@@ -207,15 +207,15 @@ export default function Home() {
             <div className="space-y-6 py-8">
               <div className="flex items-center justify-center gap-4">
                 <div className="w-10 h-10 rounded-full bg-accent text-white flex items-center justify-center font-bold text-sm" style={{ fontFamily: "Poppins, sans-serif" }}>1</div>
-                <p className="text-2xl md:text-3xl text-primary text-left" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}><span className="text-accent">Más</span> tiempo.</p>
+                <p className="text-2xl md:text-3xl text-primary text-left" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más <span className="text-accent font-black">tiempo</span>.</p>
               </div>
               <div className="flex items-center justify-center gap-4">
                 <div className="w-10 h-10 rounded-full bg-accent text-white flex items-center justify-center font-bold text-sm" style={{ fontFamily: "Poppins, sans-serif" }}>2</div>
-                <p className="text-2xl md:text-3xl text-primary text-left" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}><span className="text-accent">Más</span> capacidad de observación.</p>
+                <p className="text-2xl md:text-3xl text-primary text-left" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de <span className="text-accent font-black">observación</span>.</p>
               </div>
               <div className="flex items-center justify-center gap-4">
                 <div className="w-10 h-10 rounded-full bg-accent text-white flex items-center justify-center font-bold text-sm" style={{ fontFamily: "Poppins, sans-serif" }}>3</div>
-                <p className="text-2xl md:text-3xl text-primary text-left" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}><span className="text-accent">Más</span> capacidad de corrección.</p>
+                <p className="text-2xl md:text-3xl text-primary text-left" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de <span className="text-accent font-black">corrección</span>.</p>
               </div>
             </div>
           </div>
@@ -513,6 +513,9 @@ export default function Home() {
             </p>
 
             <div id="formulario-cierre" className="bg-white text-foreground rounded-xl p-6 md:p-8 border-t-4 border-secondary shadow-lg">
+              <div className="mb-4 pb-4 border-b-2 border-secondary bg-accent/10 p-3 rounded-lg animate-pulse">
+                <h3 className="text-base font-black text-accent" style={{ fontFamily: 'Poppins, sans-serif' }}>⏰ PLAZAS LIMITADAS - ¡ÚLTIMAS DISPONIBLES!</h3>
+              </div>
               <FormularioLead variant="cierre" />
             </div>
           </div>
