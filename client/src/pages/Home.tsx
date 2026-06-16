@@ -59,7 +59,7 @@ export default function Home() {
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1" />
-                  <span className="text-base" style={{ fontFamily: 'Inter, sans-serif' }}>Entrenadores UEFA</span>
+                  <span className="text-base" style={{ fontFamily: 'Inter, sans-serif' }}>Entrenadores UEFA PRO</span>
                 </div>
               </div>
             </div>
@@ -343,14 +343,14 @@ export default function Home() {
               'Merienda recovery',
               'Camiseta oficial SAFT Summer Clinic',
               'Días de entrenamiento flexibles',
-              'Entrenadores UEFA',
+              'Entrenadores UEFA PRO',
               'Posibilidad de acceso a SAFT Academy',
             ].map((item, idx) => (
               <Card key={idx} className="p-6 border-2 border-gray-200 bg-gray-50 hover:border-accent hover:bg-gray-100 transition-all duration-300">
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
                   <p className="text-sm text-primary" style={{ fontFamily: "Inter, sans-serif" }}>
-                    {item === 'Grupos reducidos' ? <span><span className="text-accent font-semibold">Grupos reducidos</span></span> : item === 'Entrenamientos específicos adaptados al jugador' ? <span><span className="text-accent font-semibold">Entrenamientos específicos</span> adaptados al jugador</span> : item === 'Entrenadores UEFA' ? <span><span className="text-accent font-semibold">Entrenadores UEFA</span></span> : item}
+                     {item === 'Grupos reducidos' ? <span><span className="text-accent font-semibold">Grupos reducidos</span></span> : item === 'Entrenamientos específicos adaptados al jugador' ? <span><span className="text-accent font-semibold">Entrenamientos específicos</span> adaptados al jugador</span> : item === 'Entrenadores UEFA PRO' ? <span><span className="text-accent font-semibold">Entrenadores UEFA PRO</span></span> : item}
                   </p>
                 </div>
               </Card>
