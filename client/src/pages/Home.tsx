@@ -451,7 +451,7 @@ export default function Home() {
               </Card>
               <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-2">
                 <video
-                  src="/manus-storage/TESTIMONIOPADRE1_9cc69696.mp4"
+                  src="/manus-storage/TESTIMONIOPADRE1(1)_7af7d595.mp4"
                   controls
                   className="rounded-lg w-full h-auto object-cover"
                   style={{ aspectRatio: '9/16', maxHeight: '400px' }}
