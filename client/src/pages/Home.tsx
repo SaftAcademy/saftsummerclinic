@@ -65,7 +65,6 @@ export default function Home() {
               <div className="mb-4 pb-4 border-b-2 border-secondary bg-accent/10 p-3 rounded-lg animate-pulse">
                 <h2 className="text-base font-black text-accent" style={{ fontFamily: 'Poppins, sans-serif' }}>⏰ PLAZAS LIMITADAS - ¡ÚLTIMAS DISPONIBLES!</h2>
               </div>
-              <h2 className="text-2xl mb-6" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 700 }}>Solicita información</h2>
               <FormularioLead variant="hero" />
             </div>
           </div>

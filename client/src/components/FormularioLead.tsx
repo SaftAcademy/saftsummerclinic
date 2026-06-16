@@ -193,7 +193,7 @@ export default function FormularioLead({ variant = 'hero' }: FormularioLeadProps
         className="w-full btn-gold py-3 text-base"
         style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 600 }}
       >
-        {createLeadMutation.isPending ? 'Enviando...' : 'QUIERO RECIBIR INFORMACIÓN'}
+        {createLeadMutation.isPending ? 'Enviando...' : 'EVALÚA A MI HIJO/A'}
       </Button>
 
       <p className="text-xs text-muted-foreground text-center" style={{ fontFamily: 'Inter, sans-serif' }}>
