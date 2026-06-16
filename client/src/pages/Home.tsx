@@ -254,7 +254,7 @@ export default function Home() {
                   <item.icon className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
                   <div>
                     <h3 className="text-lg text-primary mb-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-                      {item.title === 'Mejorar confianza' ? <span><span className="text-accent">Mejorar</span> confianza</span> : item.title === 'Mejorar toma de decisiones' ? <span><span className="text-accent">Mejorar</span> toma de decisiones</span> : item.title === 'Detectar bloqueos' ? <span className="text-accent">Detectar</span> : item.title === 'Corregir detalles' ? <span className="text-accent">Corregir</span> : item.title}
+                      {item.title === 'Mejorar confianza' ? <span><span className="text-accent">Mejorar</span> confianza</span> : item.title === 'Mejorar toma de decisiones' ? <span><span className="text-accent">Mejorar</span> toma de decisiones</span> : item.title === 'Detectar bloqueos' ? <span><span className="text-accent">Detectar</span> bloqueos</span> : item.title === 'Corregir detalles' ? <span><span className="text-accent">Corregir</span> detalles</span> : item.title}
                     </h3>
                     <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
                       {item.desc}
