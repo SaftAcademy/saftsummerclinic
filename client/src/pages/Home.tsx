@@ -159,9 +159,10 @@ export default function Home() {
       {/* ============================================================ */}
       <section className="py-16 md:py-20 bg-gray-50">
         <div className="container max-w-3xl">
-          <h2 className="text-4xl md:text-5xl text-primary mb-16 text-center leading-tight" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
-            Quizás te has hecho alguna de estas preguntas
-          </h2>
+          <div className="border-4 border-accent rounded-3xl p-10 md:p-14 bg-white">
+            <h2 className="text-4xl md:text-5xl text-primary mb-16 text-center leading-tight" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
+              Quizás te has hecho alguna de estas preguntas
+            </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
             {[
@@ -180,13 +181,14 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="bg-white rounded-2xl p-10 md:p-12 text-center space-y-6 border-l-4 border-secondary shadow-md">
-            <p className="text-xl text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-              Si alguna vez te has planteado alguna de estas preguntas, no eres el único.
-            </p>
-            <p className="text-2xl md:text-3xl text-primary font-bold" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
-              Cada <span className="text-accent">verano</span> hablamos con muchas familias que sienten exactamente lo mismo.
-            </p>
+            <div className="bg-white rounded-2xl p-10 md:p-12 text-center space-y-6 border-l-4 border-secondary shadow-md">
+              <p className="text-xl text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+                Si alguna vez te has planteado alguna de estas preguntas, no eres el único.
+              </p>
+              <p className="text-2xl md:text-3xl text-primary font-bold" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+                Cada <span className="text-accent">verano</span> hablamos con muchas familias que sienten exactamente lo mismo.
+              </p>
+            </div>
           </div>
         </div>
       </section>
