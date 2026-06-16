@@ -67,7 +67,7 @@ export default function Home() {
             {/* Formulario Derecha - INMEDIATO */}
             <div id="formulario-hero" className="bg-card text-card-foreground rounded-xl p-6 md:p-8 shadow-xl h-fit border-2 border-secondary">
               <div className="mb-4 pb-4 border-b-2 border-secondary bg-accent/10 p-3 rounded-lg animate-pulse">
-                <h2 className="text-base font-black text-accent" style={{ fontFamily: 'Poppins, sans-serif' }}>⏰ PLAZAS LIMITADAS - ¡ÚLTIMAS DISPONIBLES!</h2>
+                <h2 className="text-base font-black text-accent" style={{ fontFamily: 'Poppins, sans-serif' }}>⏰ PLAZAS LIMITADAS PARA JULIO 2026 - ¡ÚLTIMAS DISPONIBLES!</h2>
               </div>
               <FormularioLead variant="hero" />
             </div>
