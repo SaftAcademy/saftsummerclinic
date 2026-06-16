@@ -436,37 +436,29 @@ export default function Home() {
           </p>
 
           <div className="space-y-12">
-            {/* Caso Real 1: Achraf - Video + Info */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
-              <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-2">
-                <video
-                  src="/manus-storage/CopiadeTESTIMONIOPADRE1_1b79295d.mp4"
-                  controls
-                  className="rounded-lg w-full h-auto object-cover"
-                  style={{ aspectRatio: '9/16', maxHeight: '400px' }}
-                />
-              </Card>
-              <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-1">
-                <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Achraf Hablili</h3>
-                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>5 años con el equipo SAFT. Jugador de 1a Catalana, siendo menor de 20 años.</p>
-              </Card>
-            </div>
+            {/* Caso Real 1: Achraf - Todo en una caja */}
+            <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300">
+              <video
+                src="/manus-storage/CopiadeTESTIMONIOPADRE1_1b79295d.mp4"
+                controls
+                className="rounded-lg w-full h-auto object-cover mb-4"
+                style={{ aspectRatio: '9/16', maxHeight: '400px' }}
+              />
+              <h3 className="text-lg text-primary mb-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Achraf Hablili</h3>
+              <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>5 años con el equipo SAFT. Jugador de 1a Catalana, siendo menor de 20 años.</p>
+            </Card>
 
-            {/* Caso Real 2: Video Padre de Darío */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
-              <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-1">
-                <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Darío</h3>
-                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Su hijo ha crecido muchísimo con SAFT, tanto en el Summer Clinic como posteriormente en SAFT Academy.</p>
-              </Card>
-              <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-2">
-                <video
-                  src="/manus-storage/TESTIMONIOPADRE1(1)_7af7d595.mp4"
-                  controls
-                  className="rounded-lg w-full h-auto object-cover"
-                  style={{ aspectRatio: '9/16', maxHeight: '400px' }}
-                />
-              </Card>
-            </div>
+            {/* Caso Real 2: Papá de Darío - Todo en una caja */}
+            <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300">
+              <video
+                src="/manus-storage/TESTIMONIOPADRE1(1)_7af7d595.mp4"
+                controls
+                className="rounded-lg w-full h-auto object-cover mb-4"
+                style={{ aspectRatio: '9/16', maxHeight: '400px' }}
+              />
+              <h3 className="text-lg text-primary mb-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Papá de Darío</h3>
+              <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Su hijo ha crecido muchísimo con SAFT, tanto en el Summer Clinic como posteriormente en SAFT Academy.</p>
+            </Card>
 
             {/* Video Jugador + Caso Real 2 */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
