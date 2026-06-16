@@ -41,6 +41,11 @@ const faqItems = [
     pregunta: '¿Qué pasa si mi hijo ha perdido confianza?',
     respuesta: 'La confianza es uno de nuestros pilares. Trabajamos en un entorno seguro donde el jugador recibe correcciones constructivas y reconocimiento de sus avances. Esto ayuda a recuperar la seguridad en sí mismo.',
   },
+  {
+    id: 'individuales',
+    pregunta: '¿Se pueden solicitar entrenamientos individuales?',
+    respuesta: 'Por supuesto que sí. No hay inconveniente alguno.',
+  },
 ];
 
 export default function FAQAccordion() {
