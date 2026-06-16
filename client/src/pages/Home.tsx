@@ -465,16 +465,15 @@ export default function Home() {
                 <h3 className="text-lg text-primary mt-4 mb-3" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Antonio Alarcón</h3>
                 <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>4 temporadas en el SAFT Summer Clinic. Titular indiscutible en su equipo.</p>
               </Card>
-              <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-1">
-                <div className="bg-gray-50 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-accent/30 mb-4">
+              <Card className="p-6 border-2 border-accent bg-gradient-to-br from-primary/5 to-accent/5 hover:shadow-lg transition-all duration-300 md:col-span-1">
+                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/30 mb-4">
                   <div className="text-center">
-                    <Trophy className="w-12 h-12 text-accent mx-auto mb-2" />
-                    <p className="text-accent text-sm" style={{ fontFamily: "Inter, sans-serif" }}>📸 PLAYER_CASE_2</p>
+                    <span className="text-4xl mb-2 block">⭐</span>
+                    <p className="text-primary text-sm font-semibold" style={{ fontFamily: "Poppins, sans-serif" }}>Tú podrías ser aquí</p>
                   </div>
                 </div>
-                <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Antonio Alarcón</h3>
-                <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>Titular indiscutible</p>
-                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>4 temporadas en el SAFT Summer Clinic. Titular indiscutible en su equipo.</p>
+                <h3 className="text-lg text-primary mb-3" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Tú podrías ser el próximo caso real</h3>
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Todos los jugadores/as, de diferentes edades, combinan entrenos entre sí para ayudarse mutuamente y perfeccionar su crecimiento.</p>
               </Card>
             </div>
           </div>
