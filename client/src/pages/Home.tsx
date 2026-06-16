@@ -464,7 +464,7 @@ export default function Home() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
               <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-2">
                 <video
-                  src="/manus-storage/TESTIMONIOLANDING1JUG_470fce16.mp4"
+                  src="/manus-storage/TESTIMONIOLANDING1JUG(1)_513de7e6.mp4"
                   controls
                   className="rounded-lg w-full h-auto object-cover"
                   style={{ aspectRatio: '9/16', maxHeight: '400px' }}
