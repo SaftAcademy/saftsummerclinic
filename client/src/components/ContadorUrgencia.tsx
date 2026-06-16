@@ -61,13 +61,29 @@ export default function ContadorUrgencia() {
     return null;
   }
 
+  const handleScrollToForm = () => {
+    const formularioHero = document.getElementById('formulario-hero');
+    if (formularioHero) {
+      formularioHero.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  };
+
   return (
     <div className="fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-accent to-accent/90 text-white shadow-lg">
       <div className="container flex items-center justify-between gap-4 py-3 px-4">
         <div className="flex items-center gap-3 flex-1 min-w-0">
-          <span className="text-lg font-black whitespace-nowrap" style={{ fontFamily: 'Poppins, sans-serif' }}>
-            ⏰ ÚLTIMAS PLAZAS
-          </span>
+          <div className="flex flex-col gap-2">
+            <span className="text-lg font-black whitespace-nowrap" style={{ fontFamily: 'Poppins, sans-serif' }}>
+              ⏰ ÚLTIMAS PLAZAS
+            </span>
+            <button
+              onClick={handleScrollToForm}
+              className="bg-white text-accent px-4 py-2 rounded-lg font-black text-sm hover:bg-white/90 transition-all duration-200 transform hover:scale-105 active:scale-95 whitespace-nowrap" 
+              style={{ fontFamily: 'Poppins, sans-serif' }}
+            >
+              QUIERO EVALUARLO YA
+            </button>
+          </div>
           <div className="flex items-center gap-2 flex-wrap">
             <span className="text-sm font-semibold" style={{ fontFamily: 'Inter, sans-serif' }}>
               Cierre en:
