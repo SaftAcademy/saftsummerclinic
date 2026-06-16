@@ -194,25 +194,25 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 3.6: ¿POR QUÉ EL VERANO ES DIFERENTE? */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-white">
+      <section className="py-12 md:py-16 bg-primary">
         <div className="container max-w-3xl">
-          <h2 className="text-4xl md:text-5xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
+          <h2 className="text-4xl md:text-5xl text-white mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
             ¿Por qué el <span className="text-accent">verano</span> es diferente?
           </h2>
 
-          <div className="space-y-8 text-center">
+          <div className="space-y-8">
             <div className="space-y-6 py-8">
-              <div className="flex items-center justify-center gap-4">
-                <div className="w-10 h-10 rounded-full bg-accent text-white flex items-center justify-center font-bold text-sm" style={{ fontFamily: "Poppins, sans-serif" }}>1</div>
-                <p className="text-2xl md:text-3xl text-primary text-left" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más <span className="text-accent font-black">tiempo</span>.</p>
+              <div className="flex items-start gap-6">
+                <div className="w-12 h-12 rounded-full bg-accent text-primary flex items-center justify-center font-black text-lg flex-shrink-0" style={{ fontFamily: "Poppins, sans-serif" }}>1</div>
+                <p className="text-2xl md:text-3xl text-white text-left pt-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más <span className="text-accent font-black">tiempo</span>.</p>
               </div>
-              <div className="flex items-center justify-center gap-4">
-                <div className="w-10 h-10 rounded-full bg-accent text-white flex items-center justify-center font-bold text-sm" style={{ fontFamily: "Poppins, sans-serif" }}>2</div>
-                <p className="text-2xl md:text-3xl text-primary text-left" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de <span className="text-accent font-black">observación</span>.</p>
+              <div className="flex items-start gap-6">
+                <div className="w-12 h-12 rounded-full bg-accent text-primary flex items-center justify-center font-black text-lg flex-shrink-0" style={{ fontFamily: "Poppins, sans-serif" }}>2</div>
+                <p className="text-2xl md:text-3xl text-white text-left pt-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de <span className="text-accent font-black">observación</span>.</p>
               </div>
-              <div className="flex items-center justify-center gap-4">
-                <div className="w-10 h-10 rounded-full bg-accent text-white flex items-center justify-center font-bold text-sm" style={{ fontFamily: "Poppins, sans-serif" }}>3</div>
-                <p className="text-2xl md:text-3xl text-primary text-left" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de <span className="text-accent font-black">corrección</span>.</p>
+              <div className="flex items-start gap-6">
+                <div className="w-12 h-12 rounded-full bg-accent text-primary flex items-center justify-center font-black text-lg flex-shrink-0" style={{ fontFamily: "Poppins, sans-serif" }}>3</div>
+                <p className="text-2xl md:text-3xl text-white text-left pt-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de <span className="text-accent font-black">corrección</span>.</p>
               </div>
             </div>
           </div>
