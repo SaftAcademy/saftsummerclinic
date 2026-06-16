@@ -269,17 +269,24 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {[
               { title: 'Técnica', image: '/manus-storage/training_image_1_final_098c14af.jpg' },
-              { title: 'Toma de decisiones', image: '/manus-storage/TRAINING_IMAGE_2_DECISION_800x600_3bee4286.png' },
+              { title: 'Toma de decisiones', slot: 'TRAINING_IMAGE_2' },
               { title: 'Confianza', image: '/manus-storage/CONFIANZA800_f67d5dc3.png' },
               { title: 'Preparación para septiembre', image: '/manus-storage/PREPSEPT800_52f88993.png' },
             ].map((item, idx) => (
               <div key={idx} className="space-y-4">
-                {item.image && (
+                {item.image ? (
                   <img
                     src={item.image}
                     alt={item.title}
                     className="rounded-xl h-56 w-full object-cover shadow-md"
                   />
+                ) : (
+                  <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-xl h-56 flex items-center justify-center border-2 border-dashed border-primary/20">
+                    <div className="text-center">
+                      <Trophy className="w-12 h-12 text-primary/40 mx-auto mb-2" />
+                      <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>📸 {item.slot}</p>
+                    </div>
+                  </div>
                 )}
                 <h3 className="text-lg text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
                   {item.title}
@@ -429,20 +436,27 @@ export default function Home() {
           </p>
 
           <div className="space-y-12">
-            {/* Caso Real 1: Achraf - Video Testimonial */}
+            {/* Caso Real 1 + Video Padre */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
+              <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-1">
+                <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-primary/20 mb-4">
+                  <div className="text-center">
+                    <Trophy className="w-12 h-12 text-primary/40 mx-auto mb-2" />
+                    <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>📸 PLAYER_CASE_1</p>
+                  </div>
+                </div>
+                <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Nombre del jugador</h3>
+                <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>Club/Edad</p>
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Breve historia de su progreso.</p>
+              </Card>
               <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-2">
                 <video
-                  src="/manus-storage/CopiadeTESTIMONIOPADRE1_1b79295d.mp4"
+                  src="/manus-storage/TESTIMONIOPADRE1(1)_7af7d595.mp4"
                   controls
                   className="rounded-lg w-full h-auto object-cover"
                   style={{ aspectRatio: '9/16', maxHeight: '400px' }}
                 />
-              </Card>
-              <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-1">
-                <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Achraf Hablili</h3>
-                <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>1a Catalana, menor de 20 años</p>
-                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>5 años con el equipo SAFT. Jugador de 1a Catalana, siendo menor de 20 años.</p>
+                <p className="text-sm text-muted-foreground mt-4" style={{ fontFamily: "Inter, sans-serif" }}>Su hijo Darío ha crecido muchísimo con SAFT, tanto en el Summer Clinic como posteriormente en SAFT Academy.</p>
               </Card>
             </div>
 
