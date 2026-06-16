@@ -478,9 +478,9 @@ export default function Home() {
                     <p className="text-accent text-sm" style={{ fontFamily: "Inter, sans-serif" }}>📸 PLAYER_CASE_2</p>
                   </div>
                 </div>
-                <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Nombre del jugador</h3>
-                <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>Club/Edad</p>
-                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Breve historia de su progreso.</p>
+                <h3 className="text-lg text-primary mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Antonio Alarcón</h3>
+                <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>Titular indiscutible</p>
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>4 temporadas en el SAFT Summer Clinic. Titular indiscutible en su equipo.</p>
               </Card>
             </div>
           </div>
