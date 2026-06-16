@@ -469,7 +469,9 @@ export default function Home() {
                   className="rounded-lg w-full h-auto object-cover"
                   style={{ aspectRatio: '9/16', maxHeight: '400px' }}
                 />
-                <p className="text-sm text-muted-foreground mt-4" style={{ fontFamily: "Inter, sans-serif" }}>Testimonio Jugador</p>
+                <h3 className="text-lg text-primary mt-4 mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Antonio Alarcón</h3>
+                <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>Titular indiscutible</p>
+                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>4 temporadas en el SAFT Summer Clinic. Titular indiscutible en su equipo.</p>
               </Card>
               <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-1">
                 <div className="bg-gray-50 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-accent/30 mb-4">
