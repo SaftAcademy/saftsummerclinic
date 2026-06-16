@@ -53,11 +53,13 @@ export const appRouter = router({
         
         // Notificar al propietario
         if (lead) {
+          console.log('[Leads] Attempting to notify owner for lead:', lead.id);
           try {
-            await notifyOwner({
+            const notifyResult = await notifyOwner({
               title: `🎯 Nuevo Lead - ${input.nombreJugador}`,
               content: `📋 INFORMACIÓN DEL LEAD\n\nPadre: ${input.nombrePadre}\nJugador: ${input.nombreJugador}\nEdad: ${input.edadJugador} años\nTeléfono: ${input.telefono}\nEmail: ${input.email}\n\n📊 ATRIBUCIÓN (UTM)\nSource: ${input.utmSource || 'N/A'}\nMedium: ${input.utmMedium || 'N/A'}\nCampaign: ${input.utmCampaign || 'N/A'}\nContent: ${input.utmContent || 'N/A'}\nTerm: ${input.utmTerm || 'N/A'}\n\n⏰ Fecha: ${new Date().toLocaleString('es-ES')}\n\n👉 Llama ahora para seguimiento comercial`,
             });
+            console.log('[Leads] Notification result:', notifyResult);
           } catch (error) {
             console.error("[Leads] Failed to notify owner:", error);
           }
