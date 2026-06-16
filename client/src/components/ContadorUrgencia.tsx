@@ -69,7 +69,7 @@ export default function ContadorUrgencia() {
   };
 
   return (
-    <div className="fixed top-16 md:top-14 left-0 right-0 z-40 bg-gradient-to-r from-accent to-accent/90 text-white shadow-lg">
+    <div className="fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-accent to-accent/90 text-white shadow-lg">
       <div className="container flex items-center justify-between gap-6 md:gap-8 py-3 px-4">
         <div className="flex items-center gap-4 flex-1 min-w-0">
           <div className="flex flex-col gap-2">

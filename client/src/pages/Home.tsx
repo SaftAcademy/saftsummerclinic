@@ -34,7 +34,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 1: HERO + FORMULARIO INMEDIATO */}
       {/* ============================================================ */}
-      <section className="bg-gradient-to-b from-primary to-primary/95 text-primary-foreground pt-24 pb-12 md:pt-28 md:pb-16">
+      <section className="bg-gradient-to-b from-primary to-primary/95 text-primary-foreground pt-20 pb-12 md:pt-24 md:pb-16">
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             {/* Contenido Izquierda */}
@@ -529,8 +529,8 @@ export default function Home() {
       </section>
 
       {/* Sección Logo */}
-      <section className="bg-primary py-12 md:py-16 flex items-center justify-center">
-        <img src="/manus-storage/logo_saft_e2a7a8dc.webp" alt="SAFT Academy" className="h-20 md:h-24 w-auto" />
+      <section className="bg-primary py-16 md:py-20 flex items-center justify-center">
+        <img src="/manus-storage/logo_saft_e2a7a8dc.webp" alt="SAFT Academy" className="h-32 md:h-40 w-auto" />
       </section>
 
       {/* Footer Mínimo */}
