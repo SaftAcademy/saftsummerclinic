@@ -34,7 +34,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 1: HERO + FORMULARIO INMEDIATO */}
       {/* ============================================================ */}
-      <section className="bg-gradient-to-b from-primary to-primary/95 text-primary-foreground pt-32 pb-12 md:pt-36 md:pb-16">
+      <section className="bg-gradient-to-b from-primary to-primary/95 text-primary-foreground pt-48 pb-12 md:pt-56 md:pb-16">
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             {/* Contenido Izquierda */}

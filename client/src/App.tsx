@@ -31,9 +31,9 @@ function App() {
       >
         <TooltipProvider>
           <Toaster />
-          <header className="fixed top-0 left-0 right-0 z-40 bg-white shadow-sm">
-            <div className="container py-3 px-4">
-              <img src="/manus-storage/logo_saft_e2a7a8dc.webp" alt="SAFT Academy" className="h-10" />
+          <header className="fixed top-0 left-0 right-0 z-50 bg-white shadow-md border-b-2 border-accent">
+            <div className="container py-4 px-4 flex items-center">
+              <img src="/manus-storage/logo_saft_negro_4f16d743.webp" alt="SAFT Academy" className="h-12 md:h-14 w-auto" />
             </div>
           </header>
           <Router />
