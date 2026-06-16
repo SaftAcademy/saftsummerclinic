@@ -152,6 +152,14 @@ export default function Home() {
               <div className="bg-white rounded-lg p-4 shadow-md border-l-4 border-accent">
                 <p className="text-lg font-bold text-primary" style={{ fontFamily: "Poppins, sans-serif" }}>📊 <span className="text-accent">+1.000 jugadores</span> desde <span className="text-accent">2019</span></p>
               </div>
+              {/* Caja 5 */}
+              <div className="bg-white rounded-lg p-4 shadow-md border-l-4 border-accent">
+                <p className="text-lg font-bold text-primary" style={{ fontFamily: "Poppins, sans-serif" }}>🏛️ <span className="text-accent">Director deportivo</span> RFEF</p>
+              </div>
+              {/* Caja 6 */}
+              <div className="bg-white rounded-lg p-4 shadow-md border-l-4 border-accent">
+                <p className="text-lg font-bold text-primary" style={{ fontFamily: "Poppins, sans-serif" }}>🧠 <span className="text-accent">Coach en psicología deportiva</span> y graduado en sociología</p>
+              </div>
             </div>
           </div>
         </div>
