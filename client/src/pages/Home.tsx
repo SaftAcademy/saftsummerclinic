@@ -131,26 +131,23 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Contenido - SIMPLIFICADO */}
-            <div className="space-y-8">
-              {/* Badges - PROTAGONISMO VISUAL */}
-              <div className="space-y-4 pt-6">
-                <div className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
-                  <span className="text-base font-semibold" style={{ fontFamily: "Inter, sans-serif" }}><span className="text-secondary">Ex futbolista profesional internacional</span></span>
-                </div>
-                <div className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
-                  <span className="text-base font-semibold" style={{ fontFamily: "Inter, sans-serif" }}><span className="text-secondary">Entrenador UEFA PRO</span></span>
-                </div>
-                <div className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
-                  <span className="text-base text-muted-foreground font-semibold" style={{ fontFamily: "Inter, sans-serif" }}>Fundador de SAFT</span>
-                </div>
-                <div className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
-                  <span className="text-base font-semibold" style={{ fontFamily: "Inter, sans-serif" }}><span className="text-secondary">+1.000 jugadores</span> desde <span className="text-secondary">2019</span></span>
-                </div>
+            {/* Contenido - CAJAS BLANCAS CON EMOJIS */}
+            <div className="space-y-4 pt-6">
+              {/* Caja 1 */}
+              <div className="bg-white rounded-lg p-4 shadow-md border-l-4 border-accent">
+                <p className="text-lg font-bold text-primary" style={{ fontFamily: "Poppins, sans-serif" }}>⚽ <span className="text-accent">Ex futbolista</span> profesional internacional</p>
+              </div>
+              {/* Caja 2 */}
+              <div className="bg-white rounded-lg p-4 shadow-md border-l-4 border-accent">
+                <p className="text-lg font-bold text-primary" style={{ fontFamily: "Poppins, sans-serif" }}>🎓 <span className="text-accent">Entrenador</span> UEFA PRO</p>
+              </div>
+              {/* Caja 3 */}
+              <div className="bg-white rounded-lg p-4 shadow-md border-l-4 border-accent">
+                <p className="text-lg font-bold text-primary" style={{ fontFamily: "Poppins, sans-serif" }}>🏆 <span className="text-accent">Fundador</span> de SAFT</p>
+              </div>
+              {/* Caja 4 */}
+              <div className="bg-white rounded-lg p-4 shadow-md border-l-4 border-accent">
+                <p className="text-lg font-bold text-primary" style={{ fontFamily: "Poppins, sans-serif" }}>📊 <span className="text-accent">+1.000 jugadores</span> desde <span className="text-accent">2019</span></p>
               </div>
             </div>
           </div>
