@@ -450,13 +450,13 @@ export default function Home() {
                 <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Breve historia de su progreso.</p>
               </Card>
               <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-2">
-                <div className="bg-gray-50 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-accent/30 mb-4">
-                  <div className="text-center">
-                    <Play className="w-12 h-12 text-accent mx-auto mb-2" />
-                    <p className="text-accent text-sm" style={{ fontFamily: "Inter, sans-serif" }}>🎥 PARENT_VIDEO_1</p>
-                  </div>
-                </div>
-                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Testimonio Padre</p>
+                <video
+                  src="/manus-storage/TESTIMONIOPADRE1_9cc69696.mp4"
+                  controls
+                  className="rounded-lg w-full h-auto object-cover"
+                  style={{ aspectRatio: '9/16', maxHeight: '400px' }}
+                />
+                <p className="text-sm text-muted-foreground mt-4" style={{ fontFamily: "Inter, sans-serif" }}>Su hijo Darío ha crecido muchísimo con SAFT, tanto en el Summer Clinic como posteriormente en SAFT Academy.</p>
               </Card>
             </div>
 
@@ -469,8 +469,7 @@ export default function Home() {
                   className="rounded-lg w-full h-auto object-cover"
                   style={{ aspectRatio: '9/16', maxHeight: '400px' }}
                 />
-                <h3 className="text-lg text-primary mt-4 mb-1" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Antonio Alarcón</h3>
-                <p className="text-xs text-accent mb-3" style={{ fontFamily: "Inter, sans-serif" }}>Titular indiscutible</p>
+                <h3 className="text-lg text-primary mt-4 mb-3" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>Antonio Alarcón</h3>
                 <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>4 temporadas en el SAFT Summer Clinic. Titular indiscutible en su equipo.</p>
               </Card>
               <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-1">
