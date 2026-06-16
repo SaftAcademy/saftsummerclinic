@@ -269,7 +269,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {[
               { title: 'Técnica', image: '/manus-storage/training_image_1_final_098c14af.jpg' },
-              { title: 'Toma de decisiones', slot: 'TRAINING_IMAGE_2' },
+              { title: 'Toma de decisiones', image: '/manus-storage/PREPSEPT800_52f88993.png' },
               { title: 'Confianza', slot: 'TRAINING_IMAGE_3' },
               { title: 'Preparación para septiembre', image: '/manus-storage/TRAINING_IMAGE_4_opt_3e64ca15.png' },
             ].map((item, idx) => (
