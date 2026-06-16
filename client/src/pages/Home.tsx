@@ -529,8 +529,8 @@ export default function Home() {
       </section>
 
       {/* Sección Logo */}
-      <section className="bg-primary py-20 md:py-32 flex items-center justify-center">
-        <img src="/manus-storage/logo_saft_e2a7a8dc.webp" alt="SAFT Academy" className="h-40 md:h-56 w-auto" />
+      <section className="bg-primary py-0 flex items-center justify-center min-h-96 md:min-h-screen">
+        <img src="/manus-storage/logo_saft_e2a7a8dc.webp" alt="SAFT Academy" className="h-72 md:h-full w-auto max-h-96 md:max-h-screen" />
       </section>
 
       {/* Footer Mínimo */}
