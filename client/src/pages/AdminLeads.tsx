@@ -7,7 +7,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 import { format } from 'date-fns';
 import { es } from 'date-fns/locale';
 
-const ADMIN_PASSWORD = 'saft2026admin'; // Cambiar en producción
+const ADMIN_PASSWORD = 'CerdaN.2o26';
 
 export default function AdminLeads() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
