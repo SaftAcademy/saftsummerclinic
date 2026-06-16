@@ -52,10 +52,10 @@ export default function FAQAccordion() {
           value={item.id}
           className="border border-border rounded-lg px-4 hover:border-accent transition-colors duration-200"
         >
-          <AccordionTrigger className="text-base hover:text-accent transition-colors duration-200 py-4" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 600 }}>
+          <AccordionTrigger className="text-base text-primary hover:text-accent transition-colors duration-200 py-4" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 600 }}>
             {item.pregunta}
           </AccordionTrigger>
-          <AccordionContent className="text-base text-muted-foreground pb-4" style={{ fontFamily: 'Inter, sans-serif' }}>
+          <AccordionContent className="text-base text-primary pb-4" style={{ fontFamily: 'Inter, sans-serif' }}>
             {item.respuesta}
           </AccordionContent>
         </AccordionItem>

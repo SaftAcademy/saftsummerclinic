@@ -296,14 +296,14 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 5: ¿PARA QUIÉN ES? */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-white">
+      <section className="py-12 md:py-16 bg-primary">
         <div className="container">
-          <h2 className="text-4xl md:text-5xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
+          <h2 className="text-4xl md:text-5xl text-white mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
             ¿Para quién es el SAFT Summer Clinic?
           </h2>
 
           <div className="space-y-6 max-w-3xl mx-auto">
-            <p className="text-lg text-muted-foreground text-center mb-8" style={{ fontFamily: "Inter, sans-serif" }}>
+            <p className="text-lg text-gray-300 text-center mb-8" style={{ fontFamily: "Inter, sans-serif" }}>
               Este Summer Clinic puede ser para vosotros si...
             </p>
             <div className="grid grid-cols-1 gap-4">
@@ -313,10 +313,10 @@ export default function Home() {
               'Crees que hay aspectos de su juego que podrían mejorar con más atención.',
               'Quieres que llegue a septiembre con más confianza y mejor preparado.',
             ].map((item, idx) => (
-              <div key={idx} className="flex items-start gap-4 p-4 rounded-lg bg-gray-50 border-l-4 border-accent hover:shadow-md transition-all duration-300">
+              <div key={idx} className="flex items-start gap-4 p-4 rounded-lg bg-primary/50 border-l-4 border-accent hover:shadow-md transition-all duration-300">
                 <CheckCircle2 className="w-6 h-6 text-accent flex-shrink-0 mt-1" />
-                <p className="text-base text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
-                  ✔ {item.includes('crecer') ? <span>Sientes que tu hijo o hija todavía tiene margen para <span className="text-accent font-semibold">crecer</span>.</span> : item.includes('verano') ? <span>Te gustaría que aprovechara el <span className="text-accent font-semibold">verano</span> de forma inteligente.</span> : item.includes('mejorar') ? <span>Crees que hay aspectos de su juego que podrían <span className="text-accent font-semibold">mejorar</span> con más atención.</span> : <span>Quieres que llegue a <span className="text-accent font-semibold">septiembre</span> con más <span className="text-accent font-semibold">confianza</span> y mejor preparado.</span>}
+                <p className="text-base text-white" style={{ fontFamily: "Inter, sans-serif" }}>
+                  {item.includes('crecer') ? <span>Sientes que tu hijo o hija todavía tiene margen para <span className="text-accent font-semibold">crecer</span>.</span> : item.includes('verano') ? <span>Te gustaría que aprovechara el <span className="text-accent font-semibold">verano</span> de forma inteligente.</span> : item.includes('mejorar') ? <span>Crees que hay aspectos de su juego que podrían <span className="text-accent font-semibold">mejorar</span> con más atención.</span> : <span>Quieres que llegue a <span className="text-accent font-semibold">septiembre</span> con más <span className="text-accent font-semibold">confianza</span> y mejor preparado.</span>}
                 </p>
               </div>
             ))}
@@ -328,13 +328,13 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 6: ¿QUÉ INCLUYE? */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-primary text-white">
+      <section className="py-12 md:py-16 bg-white text-primary">
         <div className="container">
-          <h2 className="text-4xl md:text-5xl text-white mb-6 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
+          <h2 className="text-4xl md:text-5xl text-primary mb-6 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
             ¿Qué incluye el SAFT Summer Clinic?
           </h2>
 
-          <p className="text-lg text-muted-foreground text-center max-w-2xl mx-auto mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
+          <p className="text-lg text-gray-600 text-center max-w-2xl mx-auto mb-12" style={{ fontFamily: "Inter, sans-serif" }}>
             Diseñado para jugadores y jugadoras a partir de 7 años.
           </p>
 
@@ -349,11 +349,11 @@ export default function Home() {
               'Entrenadores UEFA',
               'Posibilidad de acceso a SAFT Academy',
             ].map((item, idx) => (
-              <Card key={idx} className="p-6 border-2 border-white/20 bg-white/5 hover:border-secondary hover:bg-white/10 transition-all duration-300">
+              <Card key={idx} className="p-6 border-2 border-gray-200 bg-gray-50 hover:border-accent hover:bg-gray-100 transition-all duration-300">
                 <div className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-secondary" />
-                  <p className="text-sm text-white" style={{ fontFamily: "Inter, sans-serif" }}>
-                    {item === 'Grupos reducidos' ? <span><span className="text-secondary font-semibold">Grupos reducidos</span></span> : item === 'Entrenamientos específicos adaptados al jugador' ? <span><span className="text-secondary font-semibold">Entrenamientos específicos</span> adaptados al jugador</span> : item === 'Entrenadores UEFA' ? <span><span className="text-secondary font-semibold">Entrenadores UEFA</span></span> : item}
+                  <CheckCircle2 className="w-5 h-5 flex-shrink-0 mt-1 text-accent" />
+                  <p className="text-sm text-primary" style={{ fontFamily: "Inter, sans-serif" }}>
+                    {item === 'Grupos reducidos' ? <span><span className="text-accent font-semibold">Grupos reducidos</span></span> : item === 'Entrenamientos específicos adaptados al jugador' ? <span><span className="text-accent font-semibold">Entrenamientos específicos</span> adaptados al jugador</span> : item === 'Entrenadores UEFA' ? <span><span className="text-accent font-semibold">Entrenadores UEFA</span></span> : item}
                   </p>
                 </div>
               </Card>
@@ -361,9 +361,9 @@ export default function Home() {
           </div>
 
           {/* Acceso Futuro */}
-          <div className="bg-white/10 rounded-xl p-8 max-w-2xl mx-auto mt-12 border border-secondary/30">
-            <p className="text-base text-white text-center mb-4" style={{ fontFamily: "Inter, sans-serif" }}>
-              Posibilidad de valoración para <span className="text-secondary font-semibold">SAFT Elite Management</span>
+          <div className="bg-gray-100 rounded-xl p-8 max-w-2xl mx-auto mt-12 border-2 border-accent/30">
+            <p className="text-base text-primary text-center mb-4" style={{ fontFamily: "Inter, sans-serif" }}>
+              Posibilidad de valoración para <span className="text-accent font-semibold">SAFT Elite Management</span>
             </p>
           </div>
         </div>
@@ -374,9 +374,9 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 7: ¿CÓMO FUNCIONA? */}
       {/* ============================================================ */}
-      <section className="py-12 md:py-16 bg-gray-50">
+      <section className="py-12 md:py-16 bg-primary">
         <div className="container">
-          <h2 className="text-4xl md:text-5xl text-primary mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
+          <h2 className="text-4xl md:text-5xl text-white mb-12 text-center" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 800 }}>
             ¿Cómo funciona?
           </h2>
 
@@ -388,15 +388,15 @@ export default function Home() {
               { paso: '4', titulo: 'Empieza a entrenar', desc: 'Disfruta del verano' },
             ].map((item, idx) => (
               <div key={idx} className="relative">
-                <Card className="p-6 border-2 border-gray-200 bg-white hover:border-accent hover:shadow-md transition-all duration-300 h-full">
+                <Card className="p-6 border-2 border-gray-800 bg-primary/50 hover:border-accent hover:shadow-md transition-all duration-300 h-full">
                   <div className="text-center space-y-4">
                     <div className="w-12 h-12 bg-accent text-accent-foreground rounded-full flex items-center justify-center mx-auto text-xl font-bold" style={{ fontFamily: "Poppins, sans-serif" }}>
                       {item.paso}
                     </div>
-                    <h3 className="text-lg text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
+                    <h3 className="text-lg text-white" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>
                       {item.titulo}
                     </h3>
-                    <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>
+                    <p className="text-sm text-gray-300" style={{ fontFamily: "Inter, sans-serif" }}>
                       {item.desc}
                     </p>
                   </div>
@@ -410,7 +410,7 @@ export default function Home() {
             ))}
           </div>
 
-          <p className="text-center text-muted-foreground mt-12 max-w-2xl mx-auto" style={{ fontFamily: "Inter, sans-serif" }}>
+          <p className="text-center text-gray-300 mt-12 max-w-2xl mx-auto" style={{ fontFamily: "Inter, sans-serif" }}>
             Nuestro objetivo es eliminar incertidumbre y ayudarte a encontrar la opción perfecta para tu hijo o hija.
           </p>
         </div>
