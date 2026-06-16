@@ -463,13 +463,13 @@ export default function Home() {
             {/* Video Jugador + Caso Real 2 */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 items-center">
               <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-2">
-                <div className="bg-gray-50 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-accent/30 mb-4">
-                  <div className="text-center">
-                    <Play className="w-12 h-12 text-accent mx-auto mb-2" />
-                    <p className="text-accent text-sm" style={{ fontFamily: "Inter, sans-serif" }}>🎥 PLAYER_VIDEO_1</p>
-                  </div>
-                </div>
-                <p className="text-sm text-muted-foreground" style={{ fontFamily: "Inter, sans-serif" }}>Testimonio Jugador</p>
+                <video
+                  src="/manus-storage/TESTIMONIOLANDING1JUG_470fce16.mp4"
+                  controls
+                  className="rounded-lg w-full h-auto object-cover"
+                  style={{ aspectRatio: '9/16', maxHeight: '400px' }}
+                />
+                <p className="text-sm text-muted-foreground mt-4" style={{ fontFamily: "Inter, sans-serif" }}>Testimonio Jugador</p>
               </Card>
               <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-1">
                 <div className="bg-gray-50 rounded-lg h-48 flex items-center justify-center border-2 border-dashed border-accent/30 mb-4">
