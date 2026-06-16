@@ -34,7 +34,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 1: HERO + FORMULARIO INMEDIATO */}
       {/* ============================================================ */}
-      <section className="bg-gradient-to-b from-primary to-primary/95 text-primary-foreground pt-24 pb-12 md:pt-28 md:pb-16">
+      <section className="bg-gradient-to-b from-primary to-primary/95 text-primary-foreground pt-32 pb-12 md:pt-36 md:pb-16">
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             {/* Contenido Izquierda */}
@@ -388,8 +388,8 @@ export default function Home() {
             {[
               { paso: '1', titulo: 'Solicita evaluación', desc: 'Déjanos tus datos para que podamos contactarte' },
               { paso: '2', titulo: 'Hablamos contigo', desc: 'Conocemos el perfil del jugador' },
-              { paso: '3', titulo: 'Te recomendamos', desc: 'El pack más adecuado' },
-              { paso: '4', titulo: 'Empieza a entrenar', desc: 'Disfruta del verano' },
+              { paso: '3', titulo: 'Te recomendamos', desc: 'Los entrenamientos idóneos para tu futbolista' },
+              { paso: '4', titulo: 'Empieza a entrenar', desc: 'Vuelve como un avión' },
             ].map((item, idx) => (
               <div key={idx} className="relative">
                 <Card className="p-6 border-2 border-gray-800 bg-primary/50 hover:border-accent hover:shadow-md transition-all duration-300 h-full">

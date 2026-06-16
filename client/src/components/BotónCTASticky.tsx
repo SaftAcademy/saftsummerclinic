@@ -43,7 +43,7 @@ export default function BotónCTASticky({ formularioId }: BotónCTAStickyProps) 
       <div className="container flex items-center justify-between gap-4">
         <div className="flex-1">
           <p className="text-sm md:text-base font-bold" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 700, color: '#F28C00' }}>
-            ⏰ Plazas limitadas para Julio 2026
+            ⏰ PLAZAS LIMITADAS
           </p>
         </div>
         <Button
@@ -51,7 +51,7 @@ export default function BotónCTASticky({ formularioId }: BotónCTAStickyProps) 
           className="bg-accent hover:bg-accent/90 text-black font-black text-base md:text-lg px-6 md:px-8 py-3 md:py-4 rounded-lg hover:scale-110 active:scale-95 transition-all duration-150 whitespace-nowrap flex items-center gap-2 shadow-lg hover:shadow-xl hover:shadow-accent/50 animate-pulse"
           style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 900 }}
         >
-          🚀 QUIERO EVALUAR A MI HIJO
+          🚀 RESERVAR LA MÍA
           <ChevronDown className="w-5 h-5" />
         </Button>
       </div>
