@@ -441,6 +441,7 @@ export default function Home() {
             <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300">
               <video
                 src="/manus-storage/CopiadeTESTIMONIOPADRE1_1b79295d.mp4"
+                poster="/manus-storage/poster_achraf_2611f676.jpg"
                 controls
                 className="rounded-lg w-full h-auto object-cover mb-4"
                 style={{ aspectRatio: '9/16', maxHeight: '400px' }}
@@ -453,6 +454,7 @@ export default function Home() {
             <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300">
               <video
                 src="/manus-storage/TESTIMONIOPADRE1(1)_7af7d595.mp4"
+                poster="/manus-storage/poster_padre_35b43888.jpg"
                 controls
                 className="rounded-lg w-full h-auto object-cover mb-4"
                 style={{ aspectRatio: '9/16', maxHeight: '400px' }}
@@ -466,6 +468,7 @@ export default function Home() {
               <Card className="p-6 border-2 border-accent bg-white hover:shadow-lg transition-all duration-300 md:col-span-2">
                 <video
                   src="/manus-storage/TESTIMONIOLANDING1JUG(1)_513de7e6.mp4"
+                  poster="/manus-storage/poster_achraf_2611f676.jpg"
                   controls
                   className="rounded-lg w-full h-auto object-cover"
                   style={{ aspectRatio: '9/16', maxHeight: '400px' }}
