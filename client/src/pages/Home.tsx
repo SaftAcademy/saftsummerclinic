@@ -40,7 +40,7 @@ export default function Home() {
             {/* Contenido Izquierda */}
             <div className="space-y-6">
               <h1 className="text-5xl md:text-6xl lg:text-7xl leading-tight" style={{ fontFamily: 'Poppins, sans-serif', fontWeight: 800 }}>
-                LO QUE HAGA TU HIJO O HIJA ESTE <span className="text-accent">VERANO</span> <span className="text-accent">MARCARÁ</span> LA <span className="text-accent">DIFERENCIA</span> EN <span className="text-accent">SEPTIEMBRE</span>.
+                LO QUE HAGA TU HIJO O HIJA ESTE <span className="text-accent">VERANO</span> MARCARÁ LA <span className="text-accent">DIFERENCIA</span> EN <span className="text-accent">SEPTIEMBRE</span>.
               </h1>
 
               <p className="text-xl md:text-2xl leading-relaxed text-primary-foreground font-semibold" style={{ fontFamily: 'Inter, sans-serif' }}>
