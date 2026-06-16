@@ -269,24 +269,17 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {[
               { title: 'Técnica', image: '/manus-storage/training_image_1_final_098c14af.jpg' },
-              { title: 'Toma de decisiones', slot: 'TRAINING_IMAGE_2' },
+              { title: 'Toma de decisiones', image: '/manus-storage/TRAINING_IMAGE_2_DECISION_800x600_3bee4286.png' },
               { title: 'Confianza', image: '/manus-storage/CONFIANZA800_f67d5dc3.png' },
               { title: 'Preparación para septiembre', image: '/manus-storage/PREPSEPT800_52f88993.png' },
             ].map((item, idx) => (
               <div key={idx} className="space-y-4">
-                {item.image ? (
+                {item.image && (
                   <img
                     src={item.image}
                     alt={item.title}
                     className="rounded-xl h-56 w-full object-cover shadow-md"
                   />
-                ) : (
-                  <div className="bg-gradient-to-br from-primary/10 to-accent/10 rounded-xl h-56 flex items-center justify-center border-2 border-dashed border-primary/20">
-                    <div className="text-center">
-                      <Trophy className="w-12 h-12 text-primary/40 mx-auto mb-2" />
-                      <p className="text-muted-foreground text-sm" style={{ fontFamily: "Inter, sans-serif" }}>📸 {item.slot}</p>
-                    </div>
-                  </div>
                 )}
                 <h3 className="text-lg text-primary" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 600 }}>
                   {item.title}
