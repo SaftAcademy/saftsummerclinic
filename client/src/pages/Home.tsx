@@ -4,6 +4,7 @@ import { Card } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import FormularioLead from '@/components/FormularioLead';
 import BotónCTASticky from '@/components/BotónCTASticky';
+import ContadorUrgencia from '@/components/ContadorUrgencia';
 import FAQAccordion from '@/components/FAQAccordion';
 import { Button } from '@/components/ui/button';
 import { Users, Trophy, Calendar, MapPin, CheckCircle2, Play, Zap, Target, Heart, ArrowRight } from 'lucide-react';
@@ -24,13 +25,16 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-white">
+      {/* Contador de Urgencia Sticky */}
+      <ContadorUrgencia />
+      
       {/* CTA Sticky Button */}
       <BotónCTASticky formularioId="formulario-hero" />
 
       {/* ============================================================ */}
       {/* BLOQUE 1: HERO + FORMULARIO INMEDIATO */}
       {/* ============================================================ */}
-      <section className="bg-gradient-to-b from-primary to-primary/95 text-primary-foreground pt-8 pb-12 md:pt-12 md:pb-16">
+      <section className="bg-gradient-to-b from-primary to-primary/95 text-primary-foreground pt-24 pb-12 md:pt-28 md:pb-16">
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             {/* Contenido Izquierda */}
