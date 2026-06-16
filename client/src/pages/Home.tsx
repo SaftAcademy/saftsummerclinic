@@ -34,7 +34,7 @@ export default function Home() {
       {/* ============================================================ */}
       {/* BLOQUE 1: HERO + FORMULARIO INMEDIATO */}
       {/* ============================================================ */}
-      <section className="bg-gradient-to-b from-primary to-primary/95 text-primary-foreground pt-20 pb-12 md:pt-24 md:pb-16">
+      <section className="bg-gradient-to-b from-primary to-primary/95 text-primary-foreground pt-32 pb-12 md:pt-40 md:pb-16">
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
             {/* Contenido Izquierda */}
@@ -392,7 +392,7 @@ export default function Home() {
               { paso: '4', titulo: 'Empieza a entrenar', desc: 'Vuelve como un avión' },
             ].map((item, idx) => (
               <div key={idx} className="relative">
-                <Card className="p-6 border-2 border-gray-800 bg-primary/50 hover:border-accent hover:shadow-md transition-all duration-300 h-full">
+                <Card className="p-6 border-2 border-accent bg-primary/50 hover:border-accent hover:shadow-md transition-all duration-300 h-full">
                   <div className="text-center space-y-4">
                     <div className="w-12 h-12 bg-accent text-accent-foreground rounded-full flex items-center justify-center mx-auto text-xl font-bold" style={{ fontFamily: "Poppins, sans-serif" }}>
                       {item.paso}
@@ -529,8 +529,8 @@ export default function Home() {
       </section>
 
       {/* Sección Logo */}
-      <section className="bg-primary py-16 md:py-20 flex items-center justify-center">
-        <img src="/manus-storage/logo_saft_e2a7a8dc.webp" alt="SAFT Academy" className="h-32 md:h-40 w-auto" />
+      <section className="bg-primary py-20 md:py-32 flex items-center justify-center">
+        <img src="/manus-storage/logo_saft_e2a7a8dc.webp" alt="SAFT Academy" className="h-40 md:h-56 w-auto" />
       </section>
 
       {/* Footer Mínimo */}
