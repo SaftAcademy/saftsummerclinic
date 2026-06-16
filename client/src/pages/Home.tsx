@@ -201,16 +201,20 @@ export default function Home() {
             ¿Por qué el <span className="text-accent">verano</span> es diferente?
           </h2>
 
-          <div className="space-y-8">
-            <div className="space-y-6 py-8">
+          <div className="space-y-6">
+            <div className="p-6 md:p-8 rounded-2xl border-3 border-accent">
               <div className="flex items-start gap-6">
                 <div className="w-12 h-12 rounded-full bg-accent text-primary flex items-center justify-center font-black text-lg flex-shrink-0" style={{ fontFamily: "Poppins, sans-serif" }}>1</div>
                 <p className="text-2xl md:text-3xl text-white text-left pt-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más <span className="text-accent font-black">tiempo</span>.</p>
               </div>
+            </div>
+            <div className="p-6 md:p-8 rounded-2xl border-3 border-accent">
               <div className="flex items-start gap-6">
                 <div className="w-12 h-12 rounded-full bg-accent text-primary flex items-center justify-center font-black text-lg flex-shrink-0" style={{ fontFamily: "Poppins, sans-serif" }}>2</div>
                 <p className="text-2xl md:text-3xl text-white text-left pt-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de <span className="text-accent font-black">observación</span>.</p>
               </div>
+            </div>
+            <div className="p-6 md:p-8 rounded-2xl border-3 border-accent">
               <div className="flex items-start gap-6">
                 <div className="w-12 h-12 rounded-full bg-accent text-primary flex items-center justify-center font-black text-lg flex-shrink-0" style={{ fontFamily: "Poppins, sans-serif" }}>3</div>
                 <p className="text-2xl md:text-3xl text-white text-left pt-2" style={{ fontFamily: "Poppins, sans-serif", fontWeight: 700 }}>Más capacidad de <span className="text-accent font-black">corrección</span>.</p>
@@ -378,7 +382,7 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
             {[
-              { paso: '1', titulo: 'Solicita información', desc: 'Déjanos tus datos' },
+              { paso: '1', titulo: 'Solicita evaluación', desc: 'Déjanos tus datos para que podamos contactarte' },
               { paso: '2', titulo: 'Hablamos contigo', desc: 'Conocemos el perfil del jugador' },
               { paso: '3', titulo: 'Te recomendamos', desc: 'El pack más adecuado' },
               { paso: '4', titulo: 'Empieza a entrenar', desc: 'Disfruta del verano' },
