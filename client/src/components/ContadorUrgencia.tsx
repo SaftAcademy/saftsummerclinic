@@ -71,7 +71,7 @@ export default function ContadorUrgencia() {
   return (
     <div className="fixed top-0 left-0 right-0 z-50 bg-gradient-to-r from-accent to-accent/90 text-white shadow-lg">
       <div className="container flex items-center justify-between gap-4 py-3 px-4">
-        <div className="flex items-center gap-3 flex-1 min-w-0">
+        <div className="flex items-center gap-4 flex-1 min-w-0">
           <div className="flex flex-col gap-2">
             <span className="text-lg font-black whitespace-nowrap" style={{ fontFamily: 'Poppins, sans-serif' }}>
               ⏰ ÚLTIMAS PLAZAS
@@ -84,23 +84,18 @@ export default function ContadorUrgencia() {
               EVALÚA GRATIS
             </button>
           </div>
-          <div className="flex items-center gap-2 flex-wrap">
-            <span className="text-sm font-semibold" style={{ fontFamily: 'Inter, sans-serif' }}>
-              Cierre en:
+          <div className="flex gap-1 items-center">
+            <span className="bg-white/20 px-2 py-1 rounded font-black text-sm min-w-[2.5rem] text-center">
+              {timeRemaining.dias}d
             </span>
-            <div className="flex gap-1 items-center">
-              <span className="bg-white/20 px-2 py-1 rounded font-black text-sm min-w-[2.5rem] text-center">
-                {timeRemaining.dias}d
-              </span>
-              <span className="text-xs">·</span>
-              <span className="bg-white/20 px-2 py-1 rounded font-black text-sm min-w-[2.5rem] text-center">
-                {String(timeRemaining.horas).padStart(2, '0')}h
-              </span>
-              <span className="text-xs">·</span>
-              <span className="bg-white/20 px-2 py-1 rounded font-black text-sm min-w-[2.5rem] text-center">
-                {String(timeRemaining.minutos).padStart(2, '0')}m
-              </span>
-            </div>
+            <span className="text-xs">·</span>
+            <span className="bg-white/20 px-2 py-1 rounded font-black text-sm min-w-[2.5rem] text-center">
+              {String(timeRemaining.horas).padStart(2, '0')}h
+            </span>
+            <span className="text-xs">·</span>
+            <span className="bg-white/20 px-2 py-1 rounded font-black text-sm min-w-[2.5rem] text-center">
+              {String(timeRemaining.minutos).padStart(2, '0')}m
+            </span>
           </div>
         </div>
         <button
