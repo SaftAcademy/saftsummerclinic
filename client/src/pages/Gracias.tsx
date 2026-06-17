@@ -6,10 +6,9 @@ export default function Gracias() {
   const [, setLocation] = useLocation();
 
   useEffect(() => {
-    // Disparar evento de Purchase en Meta Pixel cuando se carga esta página
+    // Disparar evento de Lead en Meta Pixel cuando se carga esta página
     if ((window as any).fbq) {
-      (window as any).fbq('track', 'Purchase', {
-        value: 0,
+      (window as any).fbq('track', 'Lead', {
         currency: 'EUR',
       });
     }
