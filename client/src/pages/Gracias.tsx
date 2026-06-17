@@ -68,7 +68,16 @@ export default function Gracias() {
             className="text-sm text-slate-500"
             style={{ fontFamily: 'Inter, sans-serif' }}
           >
-            Si tienes alguna duda mientras tanto, no dudes en escribirnos.
+            Nos puedes contactar en{' '}
+            <a
+              href="https://www.instagram.com/saftacademy"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-accent hover:underline font-semibold"
+            >
+              @saftacademy
+            </a>
+            {' '}en Instagram.
           </p>
         </div>
 

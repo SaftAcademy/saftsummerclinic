@@ -4,3 +4,4 @@
 - [x] Cambiar botón "EVALÚA GRATIS" a "RESERVA YA" en barra sticky superior
 - [x] Cambiar evento Meta Pixel en /gracias de "Purchase" a "Lead"
 - [ ] Configurar eventos en Meta Events Manager (Lead, PageView, ViewContent)
+- [x] Agregar cohete 🚀 al botón RESERVA YA en barra sticky
