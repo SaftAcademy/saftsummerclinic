@@ -5,3 +5,4 @@
 - [x] Cambiar evento Meta Pixel en /gracias de "Purchase" a "Lead"
 - [ ] Configurar eventos en Meta Events Manager (Lead, PageView, ViewContent)
 - [x] Agregar cohete 🚀 al botón RESERVA YA en barra sticky
+- [x] Cambiar texto de contacto en /gracias por enlace a Instagram @saftacademy
