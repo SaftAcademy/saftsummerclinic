@@ -81,7 +81,7 @@ export default function ContadorUrgencia() {
               className="bg-white text-accent px-4 py-2 rounded-lg font-black text-sm hover:bg-white/90 transition-all duration-200 transform hover:scale-105 active:scale-95 whitespace-nowrap" 
               style={{ fontFamily: 'Poppins, sans-serif' }}
             >
-              EVALÚA GRATIS
+              RESERVA YA
             </button>
           </div>
           <div className="flex gap-1 items-center">

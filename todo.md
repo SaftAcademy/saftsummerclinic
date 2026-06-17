@@ -1,3 +1,6 @@
 - [x] Crear página /gracias con mensaje de agradecimiento
 - [x] Redirigir formulario a /gracias después de envío exitoso
 - [x] Disparar evento Meta Pixel "Purchase" en página /gracias
+- [x] Cambiar botón "EVALÚA GRATIS" a "RESERVA YA" en barra sticky superior
+- [ ] Cambiar evento Meta Pixel en /gracias de "Purchase" a "Lead"
+- [ ] Configurar eventos en Meta Events Manager (Lead, PageView, ViewContent)
