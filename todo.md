@@ -1,0 +1,3 @@
+- [x] Crear página /gracias con mensaje de agradecimiento
+- [x] Redirigir formulario a /gracias después de envío exitoso
+- [x] Disparar evento Meta Pixel "Purchase" en página /gracias

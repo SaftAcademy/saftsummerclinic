@@ -3,6 +3,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { toast } from 'sonner';
+import { useLocation } from 'wouter';
 import { trpc } from '@/lib/trpc';
 import { captureUTMParams, fireMetaLeadEvent } from '@/lib/utm';
 
@@ -11,6 +12,7 @@ interface FormularioLeadProps {
 }
 
 export default function FormularioLead({ variant = 'hero' }: FormularioLeadProps) {
+  const [, setLocation] = useLocation();
   const [formData, setFormData] = useState({
     nombrePadre: '',
     nombreJugador: '',
@@ -77,16 +79,8 @@ export default function FormularioLead({ variant = 'hero' }: FormularioLeadProps
           edadJugador: parseInt(formData.edadJugador),
         });
 
-        toast.success('¡Perfecto! Te llamaremos pronto para explicarte todo sobre el Clínic.');
-        
-        // Limpiar formulario
-        setFormData({
-          nombrePadre: '',
-          nombreJugador: '',
-          edadJugador: '',
-          telefono: '',
-          email: '',
-        });
+        // Redirigir a pagina de agradecimiento
+        setLocation('/gracias');
       } else {
         toast.error('Hubo un error al guardar tus datos. Por favor, intenta de nuevo.');
       }
